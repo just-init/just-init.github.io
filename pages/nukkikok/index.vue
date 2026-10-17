@@ -78,8 +78,8 @@
         </div>
         <div class="nk-feature nk-feature--accent reveal">
           <span class="nk-feature__icon">🔒</span>
-          <h3 class="nk-feature__title">사진은 내 폰 안에서만</h3>
-          <p class="nk-feature__desc">모든 사진 처리는 기기 안에서 이뤄져요. 사진을 서버로 보내지 않으니 아이 사진도 안심하고 쓰세요.</p>
+          <h3 class="nk-feature__title">사진은 내 폰에서 처리해요</h3>
+          <p class="nk-feature__desc">모든 사진 처리는 기기 안에서 이뤄져요. 누끼콕 서버로 사진을 보내지 않으니 아이 사진도 안심하고 쓰세요.</p>
         </div>
       </div>
     </section>

@@ -3,16 +3,17 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← 누끼콕</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">개인정보처리방침</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2026년 10월 17일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2026년 10월 18일</p>
 
       <div class="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 leading-relaxed space-y-8">
 
         <p>딸깍공방(이하 '운영자')은 누끼콕(이하 '서비스') 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 서비스가 어떤 정보를 왜 처리하는지, 이용자가 어떤 권리를 가지는지 알려드립니다.</p>
 
         <section class="rounded-xl border border-pink-200 bg-pink-50 dark:bg-gray-800 dark:border-gray-700 p-5">
-          <h2 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">사진은 기기 밖으로 나가지 않습니다</h2>
+          <h2 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">사진은 운영자에게 보내지 않습니다</h2>
           <p>스티커를 만들기 위해 고른 사진과 그 결과물은 <strong>모두 이용자의 기기 안에서만 처리</strong>됩니다. 피사체 추출, 얼굴 위치 찾기(머리카락 다듬기), 영역 보정은 기기에 내장된 기능과 앱에 포함된 모델로 동작하며, 운영자는 이 사진을 서버로 전송하거나 수집하지 않습니다.</p>
-          <p class="mt-2">'이전 작업 계속하기'를 위해 마지막으로 자른 사진이 앱 내부 저장공간에 보관되며, 앱을 삭제하면 함께 지워집니다.</p>
+          <p class="mt-2">'내 작업 목록'에서 작업을 이어서 할 수 있도록 작업마다 자른 사진과 편집 내용이 앱 내부 저장공간에 보관되며, 작업을 지우거나 앱을 삭제하면 함께 지워집니다.</p>
+          <p class="mt-2" id="device-backup"><strong>기기 백업</strong>: 이용자가 기기 백업(iOS의 iCloud 백업, Android의 Google 백업)을 켜 두면, 앱 내부 저장공간에 있는 작업(자른 사진, 편집 내용, 얼굴 위치 포함)이 이용자 본인 계정의 백업에 포함될 수 있습니다. 그래서 새 기기로 옮겨도 작업 목록을 이어서 쓸 수 있습니다. 이 백업은 Apple·Google이 이용자 계정으로 관리하며 운영자는 접근할 수 없습니다. 백업에서 빼고 싶다면 iOS는 설정 &gt; [이름] &gt; iCloud에서 누끼콕의 백업을 끌 수 있고, Android는 기기의 Google 백업 설정을 따릅니다.</p>
           <p class="mt-2">단, 이용자가 문의하기에 직접 첨부한 사진·동영상은 문의 답변을 위해 서버에 저장됩니다(아래 1항 '문의' 참고).</p>
         </section>
 
@@ -23,8 +24,9 @@
             <li><strong>처리하는 정보</strong>: 사진에서 얼굴이 있는 사각형 영역의 위치와 크기(x, y, 너비, 높이)만 사용합니다. 얼굴 특징점(눈·코·입의 위치), 얼굴 인식·식별용 데이터(얼굴 템플릿 등), 표정·나이·성별 같은 속성은 만들지 않으며, 사람이 누구인지 식별하지 않습니다.</li>
             <li><strong>처리 방법과 장소</strong>: iOS는 Apple Vision 프레임워크, Android는 Google ML Kit 얼굴 감지 기능으로 <strong>이용자의 기기 안에서만</strong> 처리합니다.</li>
             <li><strong>이용 목적</strong>: 스티커의 머리카락 경계를 다듬을 범위를 정하는 데에만 씁니다. 저장해 둔 작업을 다시 열거나, 작업을 스티커 시트에 넣으려고 스티커를 다시 그릴 때도 같은 목적으로만 씁니다. 광고, 분석, 신원 확인, 기계 학습 모델 학습 등 다른 목적으로는 쓰지 않습니다.</li>
-            <li><strong>공유와 전송</strong>: 얼굴 정보는 서버로 전송하지 않으며, 운영자를 포함한 누구와도 공유하지 않습니다. 이용 통계와 비정상 종료 로그에도 포함되지 않습니다.</li>
-            <li><strong>보관과 삭제</strong>: 얼굴 정보는 이용자가 '내 작업 목록'에서 작업을 이어서 할 수 있도록 해당 작업과 함께 <strong>앱 내부 저장공간에만</strong> 보관합니다. 이용자가 그 작업을 지우거나 앱을 삭제하면 함께 지워지며, 운영자는 이 정보에 접근할 수 없습니다.</li>
+            <li><strong>공유와 전송</strong>: 얼굴 정보는 운영자의 서버로 전송하지 않으며, 운영자를 포함한 누구와도 공유하지 않습니다. 이용 통계와 비정상 종료 로그에도 포함되지 않습니다. 다만 이용자가 기기 백업을 켜 두면 아래와 같이 이용자 본인의 백업에 포함될 수 있습니다.</li>
+            <li><strong>보관과 삭제</strong>: 얼굴 정보는 이용자가 '내 작업 목록'에서 작업을 이어서 할 수 있도록 해당 작업과 함께 <strong>앱 내부 저장공간</strong>에 보관합니다. 이용자가 그 작업을 지우거나 앱을 삭제하면 기기에서 함께 지워지며, 운영자는 이 정보에 접근할 수 없습니다.</li>
+            <li><strong>기기 백업</strong>: 이용자가 iCloud 백업(iOS)이나 Google 백업(Android)을 켜 두면, 얼굴 정보가 작업과 함께 이용자 본인 계정의 기기 백업에 포함될 수 있습니다. 이 백업은 Apple·Google이 관리하며 운영자는 접근할 수 없습니다. 백업에 남은 사본은 각 사의 백업 정책에 따라 다음 백업 때 바뀌거나, 이용자가 백업을 지우면 삭제됩니다.</li>
           </ul>
           <div class="mt-4 rounded-xl bg-gray-50 dark:bg-gray-800 p-4 text-sm" lang="en">
             <p class="font-semibold text-gray-900 dark:text-white mb-1">Face Data (English)</p>
@@ -33,8 +35,9 @@
               <li><strong>What we use</strong>: only the position and size of the rectangle around each face (x, y, width, height). We do not create facial landmarks, face templates, face recognition or identification data, or attributes such as expression, age or gender, and we never identify who a person is.</li>
               <li><strong>How and where</strong>: processed entirely on the user's device, using Apple's Vision framework on iOS and Google ML Kit face detection on Android.</li>
               <li><strong>Use</strong>: solely to decide which area of the sticker's edge to refine as hair, including when a saved work is reopened or a sticker is redrawn to place it on a sticker sheet. Never used for advertising, analytics, identity verification or training machine learning models.</li>
-              <li><strong>Sharing</strong>: face data is never sent to any server and is not shared with us or any third party. It is not included in analytics or crash logs.</li>
-              <li><strong>Retention and deletion</strong>: so the user can continue a work later from "My works", face data is kept together with that work only in the app's private storage on the device. It is deleted when the user deletes that work or the app, and we have no access to it.</li>
+              <li><strong>Sharing</strong>: face data is never sent to our servers and is not shared with us or any third party. It is not included in analytics or crash logs. If the user has turned on device backup, it may be included in the user's own backup as described below.</li>
+              <li><strong>Retention and deletion</strong>: so the user can continue a work later from "My works", face data is kept together with that work in the app's private storage on the device. It is deleted from the device when the user deletes that work or the app, and we have no access to it.</li>
+              <li><strong>Device backup</strong>: if the user has turned on iCloud Backup (iOS) or Google backup (Android), face data may be included, together with the work, in the device backup in the user's own account. That backup is managed by Apple or Google, and we have no access to it. Copies in a backup are replaced by later backups or deleted when the user deletes the backup, according to Apple's or Google's backup policies.</li>
             </ul>
           </div>
         </section>
