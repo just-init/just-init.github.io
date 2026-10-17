@@ -54,12 +54,12 @@
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">로그인 (선택)</td>
                   <td class="py-2 pr-4">Google·Apple·카카오 계정의 이메일 주소와 이름(닉네임), 계정 고유 식별자, 로그인 방식, 기기 종류(Android/iOS), 가입·최근 로그인 시각</td>
-                  <td class="py-2">구매 내역을 계정에 연결해 재설치·기기 변경 후에도 유지, 문의 응대</td>
+                  <td class="py-2">로그인한 이용자 확인, 문의 작성과 답변 확인</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">유료 상품 구매</td>
                   <td class="py-2 pr-4">상품 ID, 구매 일시, 구매 토큰 등 구매 확인 정보</td>
-                  <td class="py-2">구매 확인 및 워터마크 해제·저장권 제공, 구매 복원</td>
+                  <td class="py-2">구매 확인 및 워터마크 해제·저장권 제공, 구매 복원 (구매 상태는 기기에만 저장하며 계정과 연결하지 않음)</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">문의</td>
@@ -91,9 +91,9 @@
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">2. 보유 및 이용 기간</h2>
           <ul class="list-disc pl-5 space-y-1">
             <li>로그인 계정(이메일, 이름): 계정 삭제 시 즉시 삭제합니다.</li>
-            <li>회원 기록(계정 식별자, 로그인 방식, 가입·삭제 일시, 구매 상태): 계정 삭제 후 다른 정보와 분리해 5년간 보관한 뒤 파기합니다. 구매 기록 보관 의무를 지키고 구매 관련 문의에 답하기 위해서입니다.</li>
+            <li>회원 기록(계정 식별자, 로그인 방식, 기기 종류, 가입·최근 로그인·삭제 일시): 계정 삭제 후 다른 정보와 분리해 1년간 보관한 뒤 파기합니다. 탈퇴 전 이용 내역과 문의에 관한 분쟁에 대응하기 위해서입니다.</li>
             <li>문의 내용과 첨부 파일: 문의 처리 후 3년 (「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 소비자 불만·분쟁 처리 기록)</li>
-            <li>구매 기록: 5년 (같은 법률에 따른 대금 결제 및 재화 공급 기록)</li>
+            <li>구매 기록: Google Play·App Store가 각 사의 정책에 따라 보관합니다. 운영자는 구매 기록을 따로 보관하지 않으며, 구매 상태는 이용자의 기기에만 저장됩니다.</li>
             <li>이용 통계: 수집일로부터 최대 14개월</li>
             <li>비정상 종료 로그: 수집일로부터 90일</li>
           </ul>
@@ -145,7 +145,7 @@
               </tbody>
             </table>
           </div>
-          <p class="mt-3">국외 이전을 원하지 않으면 로그인·문의 기능을 쓰지 않거나 아래 연락처로 삭제를 요청할 수 있습니다. 다만 이 경우 구매 내역 연동과 문의 답변을 받을 수 없습니다.</p>
+          <p class="mt-3">국외 이전을 원하지 않으면 로그인·문의 기능을 쓰지 않거나 아래 연락처로 삭제를 요청할 수 있습니다. 다만 이 경우 문의를 남기거나 답변을 받을 수 없습니다. 구매와 구매 복원은 로그인 없이도 이용할 수 있습니다.</p>
         </section>
 
         <section>
