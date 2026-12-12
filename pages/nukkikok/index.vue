@@ -234,6 +234,8 @@
         <span>·</span>
         <nuxt-link to="/nukkikok/terms">이용약관</nuxt-link>
         <span>·</span>
+        <nuxt-link to="/nukkikok/refund">교환·환불 규정</nuxt-link>
+        <span>·</span>
         <nuxt-link to="/nukkikok/delete-account">계정 삭제</nuxt-link>
         <span>·</span>
         <a href="mailto:justinit.service@gmail.com">문의</a>
