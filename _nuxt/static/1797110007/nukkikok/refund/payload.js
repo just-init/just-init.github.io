@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/nukkikok/refund", {data:[{}],fetch:{},mutations:void 0});
