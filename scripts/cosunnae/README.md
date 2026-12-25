@@ -1,14 +1,14 @@
-# 누끼콕 소개 페이지 이미지
+# Cosunnae 소개 페이지 이미지
 
-`static/nukkikok/`의 `original.webp`, `auto.webp`, `sticker.webp`를 만드는 원본과 스크립트.
+`static/cosunnae/`의 `original.webp`, `auto.webp`, `sticker.webp`를 만드는 원본과 스크립트.
 
 ```bash
-python3 scripts/nukkikok/make_images.py
+python3 scripts/cosunnae/make_images.py
 ```
 
 | 결과 | 만드는 법 |
 |---|---|
-| `original.webp` | `static/nukkikok/sample/baby1.png`을 줄인 것 |
+| `original.webp` | `static/cosunnae/sample/baby1.png`을 줄인 것 |
 | `auto.webp` | `source/auto_full.png` (Apple Vision 피사체 추출 결과, 부모님 다리 포함)을 줄인 것 |
 | `sticker.webp` | `source/sticker_face.webp` (직접 만든 얼굴 스티커)를 줄인 것 |
 

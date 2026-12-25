@@ -1,15 +1,15 @@
 <template>
   <div class="min-h-screen bg-white dark:bg-gray-900">
     <div class="max-w-3xl mx-auto px-6 py-16">
-      <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← 누끼콕</nuxt-link>
+      <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">실물 스티커 교환·환불 규정</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2026년 12월 ○○일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
 
       <div class="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 leading-relaxed space-y-8">
 
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">1. 적용 범위</h2>
-          <p>이 규정은 누끼콕 앱에서 주문하는 실물 스티커(이하 '상품')를 판매하는 꼬순내스튜디오(이하 '판매자')의 교환·환불에 적용됩니다. 앱 안의 디지털 상품(워터마크 평생 해제, 저장권)은 <nuxt-link to="/nukkikok/terms" class="text-pink-700 dark:text-pink-300 hover:underline">이용약관</nuxt-link> 6항을 따릅니다. 이 규정에 없는 내용은 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관련 법령을 따릅니다.</p>
+          <p>이 규정은 Cosunnae 앱에서 주문하는 실물 스티커(이하 '상품')를 판매하는 꼬순내스티커(이하 '판매자')의 교환·환불에 적용됩니다. 앱 안의 디지털 상품(워터마크 평생 해제, 저장권)은 <nuxt-link to="/cosunnae/terms" class="text-pink-700 dark:text-pink-300 hover:underline">이용약관</nuxt-link> 6항을 따릅니다. 이 규정에 없는 내용은 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관련 법령을 따릅니다.</p>
         </section>
 
         <section>
@@ -83,7 +83,7 @@
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">10. 판매자 정보</h2>
           <ul class="list-none space-y-1">
-            <li>상호: 꼬순내스튜디오</li>
+            <li>상호: 꼬순내스티커</li>
             <li>대표자: ○○○</li>
             <li>사업자등록번호: ○○○-○○-○○○○○</li>
             <li>통신판매업 신고번호: ○○○○-○○○○-○○○○호</li>
@@ -100,9 +100,9 @@
 
 <script>
 export default {
-  name: 'NukkiKokRefund',
+  name: 'CosunnaeRefund',
   head() {
-    return { title: '실물 스티커 교환·환불 규정 - 누끼콕' }
+    return { title: '실물 스티커 교환·환불 규정 - Cosunnae' }
   },
 }
 </script>

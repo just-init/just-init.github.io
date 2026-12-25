@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen bg-white dark:bg-gray-900">
     <div class="max-w-3xl mx-auto px-6 py-16">
-      <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← 누끼콕</nuxt-link>
+      <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">이용약관</h1>
       <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2026년 10월 5일</p>
 
@@ -9,7 +9,7 @@
 
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">1. 목적</h2>
-          <p>이 약관은 딸깍공방(이하 '운영자')이 제공하는 누끼콕(이하 '서비스')의 이용 조건과 운영자·이용자의 권리, 의무를 정합니다. 서비스는 사진 속 피사체를 추출해 스티커 이미지로 만들어 주는 모바일 앱입니다.</p>
+          <p>이 약관은 딸깍공방(이하 '운영자')이 제공하는 Cosunnae(꼬순내스튜디오, 이전 이름 누끼콕, 이하 '서비스')의 이용 조건과 운영자·이용자의 권리, 의무를 정합니다. 서비스는 사진 속 피사체를 추출해 스티커 이미지로 만들어 주는 모바일 앱입니다.</p>
         </section>
 
         <section>
@@ -113,9 +113,9 @@
 
 <script>
 export default {
-  name: 'NukkiKokTerms',
+  name: 'CosunnaeTerms',
   head() {
-    return { title: '이용약관 - 누끼콕' }
+    return { title: '이용약관 - Cosunnae' }
   },
 }
 </script>

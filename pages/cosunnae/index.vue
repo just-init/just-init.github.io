@@ -5,7 +5,7 @@
       <div class="nk-hero__text">
         <span class="nk-badge nk-fade-1">✦ 포토네임스티커 만들기 앱</span>
         <h1 class="nk-hero__title nk-fade-2">포토네임스티커,<br>집에서 <span class="nk-pink-mark">직접</span> 만들어요</h1>
-        <p class="nk-hero__sub nk-fade-3">아기 얼굴 사진 한 장이면 끝. 누끼콕이 얼굴만 콕 따서<br class="nk-br-pc">이름을 넣은 A4 네임스티커 시트로 만들어 드려요.</p>
+        <p class="nk-hero__sub nk-fade-3">아기 얼굴 사진 한 장이면 끝. Cosunnae가 얼굴만 콕 따서<br class="nk-br-pc">이름을 넣은 A4 네임스티커 시트로 만들어 드려요.</p>
         <div class="nk-hero__cta nk-fade-4">
           <a :href="appStoreUrl" class="nk-btn nk-btn--primary" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="appleIcon"/></svg>
@@ -19,7 +19,7 @@
       </div>
       <div class="nk-hero__visual nk-fade-3">
         <div class="nk-sheet">
-          <img src="/nukkikok/name-sheet.webp" alt="아기 얼굴과 이름을 넣은 포토네임스티커 A4 시트" class="nk-sheet__img" width="562" height="656" />
+          <img src="/cosunnae/name-sheet.webp" alt="아기 얼굴과 이름을 넣은 포토네임스티커 A4 시트" class="nk-sheet__img" width="562" height="656" />
         </div>
       </div>
     </header>
@@ -47,7 +47,7 @@
         <ol class="nk-steps">
           <li class="nk-step reveal">
             <div class="nk-step__img nk-step__img--photo">
-              <img src="/nukkikok/original.webp" alt="네임스티커로 만들 아기 사진" loading="lazy" />
+              <img src="/cosunnae/original.webp" alt="네임스티커로 만들 아기 사진" loading="lazy" />
             </div>
             <span class="nk-step__num">1</span>
             <h3 class="nk-step__title">사진 고르기</h3>
@@ -55,7 +55,7 @@
           </li>
           <li class="nk-step reveal">
             <div class="nk-step__img nk-checker">
-              <img src="/nukkikok/sticker.webp" alt="배경을 지우고 얼굴만 남긴 사진" loading="lazy" />
+              <img src="/cosunnae/sticker.webp" alt="배경을 지우고 얼굴만 남긴 사진" loading="lazy" />
             </div>
             <span class="nk-step__num">2</span>
             <h3 class="nk-step__title">자동으로 얼굴만 콕</h3>
@@ -63,7 +63,7 @@
           </li>
           <li class="nk-step reveal">
             <div class="nk-step__img nk-step__img--sheet">
-              <img src="/nukkikok/name-sheet.webp" alt="이름을 넣어 완성한 얼굴 네임스티커 시트" loading="lazy" />
+              <img src="/cosunnae/name-sheet.webp" alt="이름을 넣어 완성한 얼굴 네임스티커 시트" loading="lazy" />
             </div>
             <span class="nk-step__num">3</span>
             <h3 class="nk-step__title">이름 넣고 시트로 인쇄</h3>
@@ -110,7 +110,7 @@
               <tr>
                 <th scope="col"></th>
                 <th scope="col">주문제작 네임스티커</th>
-                <th scope="col" class="nk-table__ours">누끼콕으로 직접</th>
+                <th scope="col" class="nk-table__ours">Cosunnae로 직접</th>
               </tr>
             </thead>
             <tbody>
@@ -230,13 +230,13 @@
     <footer class="nk-footer">
       <span>© 2026 딸깍공방</span>
       <div class="nk-footer__links">
-        <nuxt-link to="/nukkikok/privacy">개인정보처리방침</nuxt-link>
+        <nuxt-link to="/cosunnae/privacy">개인정보처리방침</nuxt-link>
         <span>·</span>
-        <nuxt-link to="/nukkikok/terms">이용약관</nuxt-link>
+        <nuxt-link to="/cosunnae/terms">이용약관</nuxt-link>
         <span>·</span>
-        <nuxt-link to="/nukkikok/refund">교환·환불 규정</nuxt-link>
+        <nuxt-link to="/cosunnae/refund">교환·환불 규정</nuxt-link>
         <span>·</span>
-        <nuxt-link to="/nukkikok/delete-account">계정 삭제</nuxt-link>
+        <nuxt-link to="/cosunnae/delete-account">계정 삭제</nuxt-link>
         <span>·</span>
         <a href="mailto:justinit.service@gmail.com">문의</a>
       </div>
@@ -245,16 +245,16 @@
 </template>
 
 <script>
-// 포토네임스티커 키워드를 노리는 누끼콕 랜딩.
-const SITE_URL = 'https://just-init.github.io/nukkikok'
+// 포토네임스티커 키워드를 노리는 Cosunnae 랜딩.
+const SITE_URL = 'https://just-init.github.io/cosunnae'
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.brenin.nukkikok'
 const APP_STORE_URL = 'https://apps.apple.com/kr/app/id6818822346'
 const APPLE_ICON = 'M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z'
-const TITLE = '포토네임스티커 직접 만들기 - 아기 얼굴 네임스티커 앱 누끼콕'
+const TITLE = '포토네임스티커 직접 만들기 - 아기 얼굴 네임스티커 앱 Cosunnae'
 const DESCRIPTION = '아기 얼굴 사진 한 장으로 포토네임스티커를 직접 만들어요. 자동 누끼, 이름·글씨체 선택, 바로 인쇄할 수 있는 A4 시트 파일까지. 사진은 폰 밖으로 나가지 않아요. 어린이집 이름스티커 준비를 오늘 끝내세요.'
 
 export default {
-  name: 'NukkiKokPage',
+  name: 'CosunnaePage',
   data() {
     return {
       playUrl: PLAY_URL,
@@ -263,7 +263,7 @@ export default {
       faqs: [
         {
           q: '포토네임스티커를 직접 만들려면 무엇이 필요한가요?',
-          a: '누끼콕 앱과 아이 얼굴이 잘 나온 사진만 있으면 시트 파일이 완성돼요. 인쇄하려면 스티커 용지와 프린터가 필요하고, 프린터가 없으면 파일을 인쇄소에 맡기면 돼요.',
+          a: 'Cosunnae 앱과 아이 얼굴이 잘 나온 사진만 있으면 시트 파일이 완성돼요. 인쇄하려면 스티커 용지와 프린터가 필요하고, 프린터가 없으면 파일을 인쇄소에 맡기면 돼요.',
         },
         {
           q: '어떤 파일로 저장되나요?',
@@ -289,7 +289,7 @@ export default {
       {
         '@context': 'https://schema.org',
         '@type': 'MobileApplication',
-        name: '누끼콕',
+        name: 'Cosunnae',
         operatingSystem: 'iOS, Android',
         applicationCategory: 'PhotographyApplication',
         description: DESCRIPTION,
@@ -324,7 +324,7 @@ export default {
         { hid: 'description', name: 'description', content: DESCRIPTION },
         { hid: 'keywords', name: 'keywords', content: '포토네임스티커, 얼굴 네임스티커, 사진 네임스티커, 아기 얼굴 스티커, 어린이집 네임스티커, 이름스티커 만들기' },
         { hid: 'og:type', property: 'og:type', content: 'website' },
-        { hid: 'og:site_name', property: 'og:site_name', content: '누끼콕' },
+        { hid: 'og:site_name', property: 'og:site_name', content: 'Cosunnae' },
         { hid: 'og:title', property: 'og:title', content: TITLE },
         { hid: 'og:description', property: 'og:description', content: DESCRIPTION },
         { hid: 'og:url', property: 'og:url', content: SITE_URL },

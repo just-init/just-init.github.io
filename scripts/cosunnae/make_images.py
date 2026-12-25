@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""누끼콕 소개 페이지 이미지(static/nukkikok/*.webp)를 원본에서 다시 만든다.
+"""Cosunnae 소개 페이지 이미지(static/cosunnae/*.webp)를 원본에서 다시 만든다.
 
-쓰는 법: python3 scripts/nukkikok/make_images.py [--recut] [--body-sticker]
+쓰는 법: python3 scripts/cosunnae/make_images.py [--recut] [--body-sticker]
   --recut         Apple Vision으로 원본 사진의 누끼를 다시 딴다 (macOS 14+, swiftc 필요).
                   없으면 source/auto_full.png를 그대로 쓴다.
   --body-sticker  sticker.webp를 얼굴 스티커(source/sticker_face.webp) 대신
@@ -18,7 +18,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 SRC = HERE / 'source'
-OUT = ROOT / 'static' / 'nukkikok'
+OUT = ROOT / 'static' / 'cosunnae'
 PHOTO = OUT / 'sample' / 'baby1.png'
 
 WEB_MAX = 900

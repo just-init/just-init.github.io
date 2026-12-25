@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen bg-white dark:bg-gray-900">
     <div class="max-w-3xl mx-auto px-6 py-16">
-      <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
+      <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">계정 및 데이터 삭제 요청</h1>
       <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
 
@@ -63,7 +63,7 @@
           <p class="text-sm">로그인하지 않았다면 운영자가 보관하는 계정 정보가 없습니다. 앱을 삭제하면 기기에 남은 데이터가 모두 지워집니다. 광고 식별자와 이용 통계는 기기 설정에서 광고 ID를 재설정하거나 삭제해 관리할 수 있습니다.</p>
         </div>
 
-        <p class="text-sm text-gray-500 dark:text-gray-400">자세한 내용은 <nuxt-link to="/nukkikok/privacy" class="text-pink-700 dark:text-pink-300 hover:underline">개인정보처리방침</nuxt-link>을 참고해 주세요.</p>
+        <p class="text-sm text-gray-500 dark:text-gray-400">자세한 내용은 <nuxt-link to="/cosunnae/privacy" class="text-pink-700 dark:text-pink-300 hover:underline">개인정보처리방침</nuxt-link>을 참고해 주세요.</p>
       </div>
     </div>
   </div>
@@ -71,7 +71,7 @@
 
 <script>
 export default {
-  name: 'NukkiKokDeleteAccount',
+  name: 'CosunnaeDeleteAccount',
   head() {
     return { title: '계정 삭제 요청 - Cosunnae' }
   },
