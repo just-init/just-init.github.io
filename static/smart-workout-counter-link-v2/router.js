@@ -2,7 +2,7 @@ window.onload = (event) => {
     console.log("page is fully loaded");
     const queryString = window.location.search;
     const systemPlatformName = getMobileOperatingSystem()
-    var deeplinkUrl = `com.brenin.excercise://just-init.github.io/share${queryString}`;
+    var deeplinkUrl = `com.brenin.excercise://just-init.github.io/share${queryString}${window.location.hash}`;
     // if (systemPlatformName === "Android") {
     // if (systemPlatformName === "Android" && queryString.includes("version=2")) {
     //     deeplinkUrl = `https://just-init.github.io/smart-workout-counter-link/share${queryString}`;
