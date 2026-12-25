@@ -149,7 +149,7 @@
           <div class="nk-feature nk-feature--accent reveal">
             <span class="nk-feature__icon">🔒</span>
             <h3 class="nk-feature__title">사진은 내 폰에서만 처리해요</h3>
-            <p class="nk-feature__desc">누끼 따기부터 시트 만들기까지 모두 기기 안에서 이뤄져요. 누끼콕 서버로 아이 사진을 보내지 않아요.</p>
+            <p class="nk-feature__desc">누끼 따기부터 시트 만들기까지 모두 기기 안에서 이뤄져요. 시트를 공유하거나 문의에 첨부할 때만 사진을 서버로 보내요.</p>
           </div>
           <div class="nk-feature reveal">
             <span class="nk-feature__icon">💇</span>
@@ -275,7 +275,7 @@ export default {
         },
         {
           q: '아이 사진이 서버에 올라가나요?',
-          a: '아니요. 배경 제거와 시트 만들기는 모두 휴대폰 안에서 처리하고, 누끼콕 서버로 사진을 보내지 않아요.',
+          a: '스티커를 만들 때는 올라가지 않아요. 배경 제거와 시트 만들기는 모두 휴대폰 안에서 처리해요. 시트를 다른 사람에게 공유하거나 문의에 사진을 첨부할 때만 서버로 보내요.',
         },
         {
           q: '스티커는 몇 개나 들어가나요?',

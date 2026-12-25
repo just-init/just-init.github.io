@@ -1,26 +1,26 @@
 <template>
   <div class="min-h-screen bg-white dark:bg-gray-900">
     <div class="max-w-3xl mx-auto px-6 py-16">
-      <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← 누끼콕</nuxt-link>
+      <nuxt-link to="/nukkikok" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">계정 및 데이터 삭제 요청</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2026년 10월 5일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
 
       <div class="text-gray-700 dark:text-gray-300 leading-relaxed space-y-6">
-        <p>누끼콕 계정은 앱에서 바로 삭제할 수 있어요. 앱을 쓸 수 없다면 이메일로 요청해 주세요.</p>
+        <p>Cosunnae(이전 이름 누끼콕) 계정은 앱에서 바로 삭제할 수 있어요. 앱을 쓸 수 없다면 이메일로 요청해 주세요.</p>
 
         <div class="bg-pink-50 dark:bg-gray-800 rounded-2xl p-6 border border-pink-200 dark:border-gray-700">
           <p class="font-semibold text-gray-900 dark:text-white mb-1">앱에서 삭제하기</p>
-          <p class="text-sm">누끼콕 앱 → <strong>내 정보</strong> → <strong>계정 삭제</strong></p>
+          <p class="text-sm">Cosunnae 앱 → <strong>내 정보</strong> → <strong>계정 삭제</strong></p>
           <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">로그인한 지 오래됐다면 본인 확인을 위해 한 번 더 로그인해야 할 수 있어요.</p>
         </div>
 
         <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-700">
           <p class="font-semibold text-gray-900 dark:text-white mb-1">이메일로 요청하기</p>
-          <a href="mailto:justinit.service@gmail.com?subject=[누끼콕] 계정 삭제 요청"
+          <a href="mailto:justinit.service@gmail.com?subject=[Cosunnae] 계정 삭제 요청"
              class="text-pink-700 dark:text-pink-300 hover:underline">
             justinit.service@gmail.com
           </a>
-          <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">제목: [누끼콕] 계정 삭제 요청</p>
+          <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">제목: [Cosunnae] 계정 삭제 요청</p>
           <p class="text-sm text-gray-500 dark:text-gray-400">본문: 로그인 방식(Google, Apple 또는 카카오)과 계정 이메일</p>
         </div>
 
@@ -28,7 +28,8 @@
           <p class="font-semibold text-gray-900 dark:text-white mb-2">바로 삭제되는 데이터</p>
           <ul class="list-disc pl-5 space-y-1 text-sm">
             <li>로그인 계정 (이메일, 이름·닉네임)</li>
-            <li>카카오로 로그인했다면 카카오 계정과 누끼콕의 연결도 끊어요.</li>
+            <li>내가 공유한 스티커 시트와 사진, 공유 기록. 받는 사람도 더 이상 새로 받을 수 없어요. 받는 사람이 미리 복제하거나 내보낸 파일은 지울 수 없어요.</li>
+            <li>카카오로 로그인했다면 카카오 계정과 Cosunnae의 연결도 끊어요.</li>
           </ul>
         </div>
 
@@ -53,7 +54,7 @@
             <li>구매 상태는 계정이 아니라 기기와 스토어 구매 기록에 남기 때문에, 계정을 삭제해도 워터마크 평생 해제와 남은 저장권은 그대로 쓸 수 있습니다. 다만 앱을 삭제하면 남은 저장권은 복원되지 않습니다.</li>
             <li>워터마크 평생 해제는 Google Play 또는 App Store 구매 기록에 남아 있어, 같은 스토어 계정으로 다시 복원할 수 있습니다.</li>
             <li>스토어 결제 내역은 Google·Apple이 따로 관리하며, 운영자가 지울 수 없습니다.</li>
-            <li>사진과 작업 중인 내용은 처음부터 기기 안에만 저장됩니다. 앱을 삭제하면 함께 지워지며, 앨범에 저장한 스티커는 사진 앱에서 직접 지워 주세요.</li>
+            <li>공유하거나 문의에 첨부하지 않은 사진과 작업 중인 내용은 기기 안에만 저장됩니다. 앱을 삭제하면 함께 지워지며, 앨범에 저장한 스티커는 사진 앱에서 직접 지워 주세요.</li>
           </ul>
         </div>
 
@@ -72,7 +73,7 @@
 export default {
   name: 'NukkiKokDeleteAccount',
   head() {
-    return { title: '계정 삭제 요청 - 누끼콕' }
+    return { title: '계정 삭제 요청 - Cosunnae' }
   },
 }
 </script>
