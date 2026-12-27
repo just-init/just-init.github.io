@@ -1,348 +1,251 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>개인정보처리방침 · 내가만든트레이너</title>
-  <meta name="description" content="내가만든트레이너(내만트) 개인정보처리방침" />
-  <meta name="theme-color" content="#282b33" />
-  <link rel="icon" href="/app-icons/smart-workout-counter.png" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <style>
-    :root {
-      --s0: #282b33; --s1: #2f333c; --s2: #35373f; --s3: #484a4f;
-      --t1: #fdfdfd; --t2: #bbbbbb; --t3: #797979;
-      --point: #8743ff;
-      --grad-point: linear-gradient(135deg, #4136f1, #8743ff);
-      --hairline: rgba(187, 187, 187, 0.14);
-      --r-md: 12px;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; background: var(--s0); color: var(--t2);
-      font-family: 'Pretendard Variable', Pretendard, 'Noto Sans KR', -apple-system,
-        BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-      font-size: 15.5px; line-height: 1.8; letter-spacing: -0.01em;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 24px; }
-
-    .nav { position: sticky; top: 0; z-index: 50; background: rgba(40,43,51,.86); backdrop-filter: blur(12px); border-bottom: 1px solid var(--hairline); }
-    .nav .wrap { display: flex; align-items: center; gap: 12px; height: 64px; max-width: 1080px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--t1); font-size: 17px; }
-    .brand img { width: 30px; height: 30px; border-radius: 8px; }
-    .nav .grow { flex: 1; }
-    .nav a.lnk { color: var(--t3); font-size: 14px; font-weight: 600; padding: 6px 10px; border-radius: 8px; }
-    .nav a.lnk:hover, .nav a.lnk.on { color: var(--t1); }
-
-    .doc { padding: 56px 0 40px; }
-    .back { display: inline-block; font-size: 13.5px; font-weight: 600; color: #b795ff; margin-bottom: 26px; }
-    h1 { color: var(--t1); font-size: clamp(28px, 5vw, 38px); font-weight: 800; letter-spacing: -0.03em; margin: 0; line-height: 1.25; }
-    .meta { margin-top: 10px; font-size: 13.5px; color: var(--t3); }
-
-    .callout {
-      background: linear-gradient(135deg, #3a2f4d, #33353d); border: 1px solid rgba(135,67,255,.25);
-      border-radius: var(--r-md); padding: 20px 22px; margin: 30px 0 4px; font-size: 14.5px;
-    }
-    .callout > b:first-child { display: block; color: var(--t1); margin-bottom: 6px; font-size: 15.5px; }
-
-    .toc { margin: 26px 0 8px; padding: 20px 22px; background: var(--s1); border-radius: var(--r-md); border: 1px solid var(--hairline); }
-    .toc b { display: block; color: var(--t1); font-size: 13px; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 10px; }
-    .toc ol { margin: 0; padding-left: 18px; columns: 2; column-gap: 26px; }
-    .toc li { font-size: 13.5px; line-height: 1.9; color: var(--t3); break-inside: avoid; }
-    .toc a:hover { color: var(--t1); }
-
-    section.art { padding: 30px 0 0; scroll-margin-top: 80px; }
-    section.art h2 {
-      color: var(--t1); font-size: 19px; font-weight: 700; letter-spacing: -0.02em;
-      margin: 0 0 10px; padding-top: 8px;
-    }
-    section.art h2 .n { color: #b795ff; font-weight: 800; margin-right: 8px; }
-    section.art p { margin: 0 0 12px; }
-    section.art ul, section.art ol { margin: 0 0 14px; padding-left: 20px; }
-    section.art li { margin-bottom: 6px; }
-    b, strong { color: var(--t1); font-weight: 700; }
-
-    table {
-      width: 100%; border-collapse: collapse; margin: 6px 0 16px; font-size: 14px;
-      display: block; overflow-x: auto; white-space: nowrap;
-    }
-    table thead th {
-      text-align: left; color: var(--t1); font-size: 12.5px; font-weight: 800;
-      letter-spacing: 0.03em; padding: 10px 14px; background: var(--s1); border-bottom: 1px solid var(--hairline);
-    }
-    table td { padding: 11px 14px; border-bottom: 1px solid var(--hairline); color: var(--t2); vertical-align: top; }
-    table td:first-child { color: var(--t1); font-weight: 600; }
-    @media (min-width: 700px) { table { display: table; white-space: normal; } table td:first-child { white-space: nowrap; } }
-
-    hr { border: 0; border-top: 1px solid var(--hairline); margin: 40px 0 0; }
-
-    footer { padding: 40px 0 56px; }
-    footer .links { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
-    footer .links a { font-size: 14px; font-weight: 600; color: var(--t2); }
-    footer .links a:hover { color: var(--t1); }
-    footer p { margin: 4px 0; font-size: 12.5px; color: var(--t3); line-height: 1.7; }
-
-    @media (max-width: 700px) { .toc ol { columns: 1; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내만트 개인정보처리방침</title>
+<meta name="theme-color" content="#0f1116">
+<link rel="icon" href="/app-icons/smart-workout-counter.png">
+<style>
+:root { color-scheme: dark; --bg: #0f1116; --surface: #1a1d26; --line: #262a36; --text: #f9f9fa; --text2: #c3c5c9; --text3: #9c9fa5; --lime: #c5ea52; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text2); font: 16px/1.75 Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+[lang=ja] { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif; }
+[lang=ko] { word-break: keep-all; }
+.doc, .pick div { max-width: 800px; margin: 0 auto; padding-inline: 20px; overflow-wrap: anywhere; }
+a { color: var(--lime); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 4px; }
+b, h1, h2, h3 { color: var(--text); }
+.pick { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--line); }
+.pick div { display: flex; gap: 4px; justify-content: flex-end; padding-block: 6px; }
+.pick a { padding: 8px 14px; min-height: 44px; border-radius: 22px; color: var(--text2); font-size: 15px; text-decoration: none; }
+.pick a[aria-current] { background: var(--text); color: var(--bg); font-weight: 700; }
+.top, footer { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; font-size: 14px; }
+.top { padding-top: 20px; }
+.top a, footer a { color: var(--text2); padding-block: 8px; text-decoration: none; }
+.top .brand { color: var(--text); font-size: 17px; font-weight: 800; margin-right: auto; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.25; letter-spacing: -.02em; margin: 36px 0 20px; }
+h2 { font-size: 23px; line-height: 1.35; margin: 56px 0 12px; }
+h3 { font-size: 17px; margin: 30px 0 8px; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 16px; padding-left: 20px; }
+li { margin-bottom: 8px; }
+.toc { background: var(--surface); border-radius: 16px; padding: 18px 22px; margin-top: 28px; }
+.toc ol { margin: 8px 0 0; padding-left: 22px; }
+.toc li { margin: 0; }
+.toc a { display: inline-block; padding-block: 5px; color: var(--text2); text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 15px; line-height: 1.6; }
+th, td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+th { color: var(--text3); font-size: 14px; font-weight: 600; }
+td:first-child { color: var(--text); }
+footer { margin-top: 64px; padding-block: 24px 48px; border-top: 1px solid var(--line); }
+footer p { flex-basis: 100%; margin: 8px 0 0; color: var(--text3); font-size: 13px; }
+@media (min-width: 640px) { .toc ol { columns: 2; } }
+@media (max-width: 639px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { background: var(--surface); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  td { border: 0; padding: 0; }
+  td + td { margin-top: 8px; }
+  td:first-child { font-weight: 700; }
+  td + td::before { content: attr(data-l); display: block; color: var(--text3); font-size: 13px; }
+}
+@media print { .pick { display: none; } }
+</style>
 </head>
 <body>
+<div class="pick"><div><a href="?lang=ko" data-lang="ko" lang="ko">한국어</a><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=ja" data-lang="ja" lang="ja">日本語</a></div></div>
+<main>
+<div class="doc" lang="ko" data-title="내만트 개인정보처리방침">
+<nav class="top"><a class="brand" href="./?lang=ko">내만트</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a></nav>
+<h1>내만트 개인정보처리방침</h1>
+<p>내만트(내가만든트레이너, 이하 "앱")를 만드는 딸깍공방(Just Init)이 어떤 정보를 왜 쓰고, 언제 지우는지 알려드립니다.</p>
+<ul><li>가입이나 로그인 없이 쓰는 앱입니다. 이름, 전화번호, 이메일을 묻지 않습니다.</li><li>루틴, 일정, 운동 기록은 휴대폰에 저장합니다. 만트의 코칭을 받겠다고 동의했을 때만 운동 기록을 서버로 보냅니다.</li><li>개인정보를 팔지 않습니다.</li></ul>
 
-<div class="nav">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="/app-icons/smart-workout-counter.png" alt="내가만든트레이너 아이콘" />내만트</a>
-    <span class="grow"></span>
-    <a class="lnk" href="./terms">이용약관</a>
-    <a class="lnk on" href="./privacy">개인정보처리방침</a>
-    <a class="lnk" href="./license">오픈소스</a>
-  </div>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#ko-1">어떤 정보를 왜 쓰나요</a></li><li><a href="#ko-2">언제까지 보관하나요</a></li><li><a href="#ko-3">누구에게 맡기나요</a></li><li><a href="#ko-4">해외로 보내는 정보</a></li><li><a href="#ko-5">내 정보를 보고, 고치고, 지우려면</a></li><li><a href="#ko-6">어린이</a></li><li><a href="#ko-7">안전하게 지키는 방법</a></li><li><a href="#ko-8">물어볼 곳</a></li><li><a href="#ko-9">바뀔 때</a></li></ol></nav>
+<h2 id="ko-1">1. 어떤 정보를 왜 쓰나요</h2>
+<h3>휴대폰에만 저장하는 정보</h3>
+<p>루틴, 일정, 운동 기록, 레벨과 능력치, 앱 설정은 휴대폰에 저장합니다. 앱을 지우면 함께 지워집니다. 휴대폰의 백업을 켜 두었다면 Apple이나 Google의 백업에 담길 수 있습니다.</p>
+<h3>만트의 코칭에 동의한 분의 정보</h3>
+<p>동의하지 않으면 보내지 않으며, 코칭을 뺀 다른 기능은 그대로 쓸 수 있습니다.</p>
+<table><thead><tr><th scope="col">정보</th><th scope="col">쓰는 까닭</th></tr></thead><tbody><tr><td data-l="정보">최근 38일의 운동 기록: 날짜와 시간, 한 운동과 횟수, 걸린 시간, 운동이 어땠는지 고른 답</td><td data-l="쓰는 까닭">기록에 맞는 코칭 만들기</td></tr><tr><td data-l="정보">운동 일정과, 기록이나 일정에 든 루틴의 구성</td><td data-l="쓰는 까닭">다음 운동에서 바꿀 것 고르기</td></tr><tr><td data-l="정보">설문 답변: 얻고 싶은 것, 운동 경험, 신경 쓰고 싶은 곳, 운동할 수 있는 시간</td><td data-l="쓰는 까닭">목표에 맞추기</td></tr><tr><td data-l="정보">받은 코칭을 적용했는지</td><td data-l="쓰는 까닭">다음 코칭에 반영하기</td></tr><tr><td data-l="정보">언어, 시간대, 코칭을 신청한 때, 구독 중인지</td><td data-l="쓰는 까닭">알맞은 언어와 시각에 보내기</td></tr><tr><td data-l="정보">앱이 만든 익명 로그인 번호와 접속할 때의 IP 주소</td><td data-l="쓰는 까닭">다른 사람의 기록과 섞이지 않게 하기</td></tr></tbody></table>
+<p>루틴에 붙인 이름과 직접 지은 운동의 이름은 보내지 않습니다. 직접 지은 운동은 번호로만 보냅니다.</p>
+<h3>문의를 보낸 분의 정보</h3>
+<p>문의에 적은 글, 보낸 시각, 휴대폰의 종류(아이폰인지 안드로이드인지), 앱에서 휴대폰을 구분하는 번호(안드로이드 ID 또는 iOS의 공급업체 식별자)를 받습니다. 문의를 확인하고 같은 분의 문의인지 아는 데 씁니다. 답을 받고 싶어 연락처를 적었다면 그 내용도 함께 저장됩니다.</p>
+<h3>앱을 쓰는 동안 저절로 모이는 정보</h3>
+<table><thead><tr><th scope="col">정보</th><th scope="col">쓰는 까닭</th></tr></thead><tbody><tr><td data-l="정보">본 화면, 운동을 시작하고 마친 것, 운동이 어땠는지 고른 답, 산 상품과 가격, 이용권의 종류, 기기 종류와 운영체제, 대략의 지역, 앱이 설치된 것을 구분하는 번호, 광고 ID(아이폰은 추적을 허락했을 때만)</td><td data-l="쓰는 까닭">앱을 어떻게 쓰는지 세고 고치기</td></tr><tr><td data-l="정보">오류의 종류와 난 자리, 기기 종류와 운영체제, 앱이 설치된 것을 구분하는 번호</td><td data-l="쓰는 까닭">오류 고치기</td></tr><tr><td data-l="정보">광고 ID(아이폰은 추적을 허락했을 때만), IP 주소, 기기 정보, 광고를 보거나 누른 것, 앱의 오류와 성능 정보</td><td data-l="쓰는 까닭">광고를 보여주고 잘 나오는지 살피기, 부정 클릭 막기</td></tr></tbody></table>
+<p>이용 통계에 루틴과 운동의 이름, 직접 적은 글은 넣지 않습니다. 구독하거나 예전 PRO를 산 분에게는 광고를 보여주지 않습니다.</p>
+<h3>예전 앱에서 만든 루틴</h3>
+<p>3.2.1까지의 앱은 새로 만들거나 공유한 루틴의 이름과 구성, 만든 시각, 휴대폰을 구분하는 번호를 서버에 저장했습니다. 공유 링크를 열고 앱을 고치는 데 쓰려던 것입니다. 4.0.0부터는 저장하지 않습니다. 운동 기록은 예전 앱에서도 보내지 않았습니다.</p>
+<h3>결제</h3>
+<p>결제는 Apple App Store와 Google Play가 처리합니다. 카드 번호 같은 결제 정보는 받지 않으며, 무엇을 샀는지는 휴대폰에서 확인합니다. 산 상품과 가격은 이용 통계에도 들어갑니다.</p>
+<h3>루틴 공유</h3>
+<p>친구에게 보내는 링크 안에 루틴의 이름과 구성이 들어 있습니다. 서버에 저장하지 않지만, 링크를 받은 사람은 누구나 볼 수 있습니다.</p>
+<h2 id="ko-2">2. 언제까지 보관하나요</h2>
+<table><thead><tr><th scope="col">정보</th><th scope="col">보관 기간</th></tr></thead><tbody><tr><td data-l="정보">코칭에 보낸 운동 기록</td><td data-l="보관 기간">코칭을 끄거나 "내 데이터 삭제"를 할 때까지. 60일 넘게 앱에서 소식이 없으면 지웁니다</td></tr><tr><td data-l="정보">받은 코칭</td><td data-l="보관 기간">"내 데이터 삭제"를 할 때까지. 60일 넘게 앱에서 소식이 없으면 지웁니다</td></tr><tr><td data-l="정보">익명 로그인 번호</td><td data-l="보관 기간">"내 데이터 삭제"를 할 때까지. 운동 기록을 지운 뒤에 남은 번호만으로는 누구인지 알 수 없습니다</td></tr><tr><td data-l="정보">문의</td><td data-l="보관 기간">받은 날부터 3년 (전자상거래법에 따른 소비자 불만 기록)</td></tr><tr><td data-l="정보">예전 앱에서 저장한 루틴</td><td data-l="보관 기간">예전 공유 링크를 여는 데 필요한 동안. 지워달라고 하시면 바로 지웁니다</td></tr><tr><td data-l="정보">이용 통계</td><td data-l="보관 기간">14개월</td></tr><tr><td data-l="정보">오류 기록</td><td data-l="보관 기간">90일</td></tr></tbody></table>
+<p>구독이 끝나도 코칭을 끄기 전까지는 기록을 보관합니다. 기간이 끝나거나 필요가 없어진 정보는 되살릴 수 없게 지웁니다.</p>
+<h2 id="ko-3">3. 누구에게 맡기나요</h2>
+<p>앱을 운영하려고 아래 회사에 일을 맡깁니다.</p>
+<table><thead><tr><th scope="col">맡는 곳</th><th scope="col">하는 일</th></tr></thead><tbody><tr><td data-l="맡는 곳">Google (Firebase)</td><td data-l="하는 일">코칭 기록, 문의, 예전 앱에서 저장한 루틴 보관, 익명 로그인, 이용 통계, 오류 기록</td></tr><tr><td data-l="맡는 곳">Google (AdMob)</td><td data-l="하는 일">광고 보여주기</td></tr><tr><td data-l="맡는 곳">Anthropic (Claude)</td><td data-l="하는 일">코칭 글의 일부 쓰기</td></tr><tr><td data-l="맡는 곳">Discord</td><td data-l="하는 일">새 문의가 왔다고 운영자에게 알리기</td></tr></tbody></table>
+<p>광고를 보여줄 때 Google은 받은 정보를 자신의 방침에 따라 쓸 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너의 앱에서 정보를 쓰는 방법</a>에서 볼 수 있습니다. 이 밖에는 법에 따라 요구받은 때가 아니면 다른 곳에 주지 않습니다.</p>
+<h3>AI에게 보내는 것</h3>
+<p>코칭 글의 일부는 AI가 쓰고, 보내기 전에 사람이 확인합니다. AI에게는 지난주의 운동 횟수, 바꿀 운동과 횟수, 설문 답변처럼 <b>글을 쓰는 데 필요한 요약만</b> 보냅니다. 익명 로그인 번호와 직접 지은 이름은 보내지 않습니다.</p>
+<h2 id="ko-4">4. 해외로 보내는 정보</h2>
+<p>코칭 기록, 문의, 예전 앱에서 저장한 루틴은 한국(서울)에 있는 Google 서버에 보관합니다. 아래 정보는 인터넷으로 해외에 전달됩니다.</p>
+<table><thead><tr><th scope="col">받는 곳</th><th scope="col">나라</th><th scope="col">보내는 정보</th><th scope="col">보내는 때</th><th scope="col">보관 기간</th></tr></thead><tbody><tr><td data-l="받는 곳">Google LLC (익명 로그인)</td><td data-l="나라">미국</td><td data-l="보내는 정보">익명 로그인 번호, IP 주소</td><td data-l="보내는 때">코칭에 동의할 때와 코칭을 주고받을 때</td><td data-l="보관 기간">IP 주소는 몇 주, 번호는 지운 뒤 180일 안</td></tr><tr><td data-l="받는 곳">Google LLC (통계, 오류)</td><td data-l="나라">미국 등 Google 시설이 있는 나라</td><td data-l="보내는 정보">위의 이용 통계와 오류 정보</td><td data-l="보내는 때">앱을 쓸 때</td><td data-l="보관 기간">2번의 표와 같음</td></tr><tr><td data-l="받는 곳">Google LLC (광고)</td><td data-l="나라">미국 등 Google 시설이 있는 나라</td><td data-l="보내는 정보">위의 광고 정보</td><td data-l="보내는 때">광고를 볼 때</td><td data-l="보관 기간">Google의 방침에 따름</td></tr><tr><td data-l="받는 곳">Anthropic, PBC</td><td data-l="나라">미국</td><td data-l="보내는 정보">코칭 글을 쓰는 데 필요한 요약</td><td data-l="보내는 때">코칭을 만들 때</td><td data-l="보관 기간">최대 30일</td></tr><tr><td data-l="받는 곳">Discord Inc.</td><td data-l="나라">미국</td><td data-l="보내는 정보">문의한 글, 보낸 시각, 휴대폰의 종류와 구분 번호</td><td data-l="보내는 때">문의를 보낼 때</td><td data-l="보관 기간">받은 날부터 3년</td></tr></tbody></table>
+<p>코칭에 동의하지 않거나 설정에서 끄면 익명 로그인 정보와 코칭 요약을 보내지 않습니다. 문의를 보내지 않으면 Discord로 가는 정보도 없습니다.</p>
+<h2 id="ko-5">5. 내 정보를 보고, 고치고, 지우려면</h2>
+<ul><li><b>코칭 끄기:</b> 설정에서 끄면 서버에 보낸 운동 기록을 지우고 더는 보내지 않습니다.</li><li><b>내 데이터 삭제:</b> 설정에서 누르면 서버의 운동 기록과 받은 코칭을 모두 지웁니다.</li><li><b>예전 앱에서 저장한 루틴:</b> 아래 이메일로 루틴의 이름과 만든 때, 또는 공유 링크를 알려주시면 찾아서 지웁니다.</li><li><b>휴대폰의 기록:</b> 앱에서 하나씩 지우거나, 앱을 지우면 됩니다.</li><li><b>맞춤 광고:</b> 휴대폰 설정에서 광고 ID를 지우거나 추적을 끌 수 있습니다. 동의가 필요한 나라에서는 앱의 설정에서도 바꿀 수 있습니다.</li><li><b>그 밖의 요청:</b> 아래 연락처로 보내주시면 확인하고 처리합니다. 가입이 없는 앱이라 누구의 정보인지 알 수 있도록 문의를 보낸 때와 내용을 여쭤볼 수 있습니다.</li></ul>
+<p>구독은 정보를 지워도 해지되지 않습니다. App Store나 Google Play의 구독 관리에서 따로 해지해 주세요.</p>
+<h2 id="ko-6">6. 어린이</h2>
+<p>만 14세 미만 어린이를 위해 만든 앱이 아니며, 어린이의 정보를 알면서 모으지 않습니다. 모은 것을 알게 되면 바로 지웁니다.</p>
+<h2 id="ko-7">7. 안전하게 지키는 방법</h2>
+<ul><li>정보를 주고받을 때 암호화합니다.</li><li>코칭 기록은 다른 이용자가 볼 수 없습니다. 앱에서는 본인의 익명 번호로만 읽고 지울 수 있습니다.</li><li>코칭을 만들 때는 운영자의 컴퓨터에 기록을 잠시 내려받으며, 운영자만 볼 수 있습니다.</li></ul>
+<h2 id="ko-8">8. 물어볼 곳</h2>
+<ul><li>개인정보 보호책임자: 최정심 (대표)</li><li>이메일: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>상호: 딸깍공방(Just Init), 사업자등록번호 524-44-01023</li></ul>
+<p>개인정보 침해로 도움이 필요하면 아래에도 물어볼 수 있습니다.</p>
+<ul><li>개인정보침해신고센터: 국번 없이 118, privacy.kisa.or.kr</li><li>개인정보분쟁조정위원회: 1833-6972, www.kopico.go.kr</li><li>대검찰청: 국번 없이 1301, www.spo.go.kr</li><li>경찰청: 국번 없이 182, ecrm.cyber.go.kr</li></ul>
+<h2 id="ko-9">9. 바뀔 때</h2>
+<p>내용이 바뀌면 시행하기 7일 전부터 이 페이지에서 알립니다. 이용자에게 불리하거나 중요한 내용은 30일 전부터 알립니다.</p>
+<p>시행일: 2027년 1월 3일</p>
+<footer><a href="./?lang=ko">내가만든트레이너</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a><a href="mailto:justinit.service@gmail.com">문의하기</a><p>Copyright © Just Init. All rights reserved.</p></footer>
 </div>
+<div class="doc" lang="en" data-title="MyMant Privacy Policy">
+<nav class="top"><a class="brand" href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a></nav>
+<h1>MyMant Privacy Policy</h1>
+<p>This policy explains what information Just Init, the maker of MyMant (the "app"), uses, why, and when it is deleted.</p>
+<ul><li>You can use the app without signing up or logging in. We don't ask for your name, phone number or email address.</li><li>Your routines, schedule and workout records are stored on your phone. We send workout records to our server only if you agree to get coaching from Mant.</li><li>We don't sell personal information.</li></ul>
 
-<main class="doc">
-  <div class="wrap">
-    <a class="back" href="./">← 내가만든트레이너</a>
-    <h1>개인정보처리방침</h1>
-    <p class="meta">시행일: 2026년 9월 1일</p>
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#en-1">What we use and why</a></li><li><a href="#en-2">How long we keep it</a></li><li><a href="#en-3">Companies that help us</a></li><li><a href="#en-4">Information sent to other countries</a></li><li><a href="#en-5">Seeing, correcting and deleting your information</a></li><li><a href="#en-6">Children</a></li><li><a href="#en-7">How we keep it safe</a></li><li><a href="#en-8">Contact</a></li><li><a href="#en-9">Changes</a></li></ol></nav>
+<h2 id="en-1">1. What we use and why</h2>
+<h3>Information stored only on your phone</h3>
+<p>Your routines, schedule, workout records, level, stats and app settings are stored on your phone. Deleting the app deletes them too. If phone backup is on, they may be included in your Apple or Google backup.</p>
+<h3>If you agree to get coaching from Mant</h3>
+<p>If you don't agree, none of this is sent, and you can still use everything in the app except coaching.</p>
+<table><thead><tr><th scope="col">Information</th><th scope="col">Why we use it</th></tr></thead><tbody><tr><td data-l="Information">Workout records from the last 38 days: date and time, moves and reps, how long it took, and how you said it felt</td><td data-l="Why we use it">To make coaching that fits your records</td></tr><tr><td data-l="Information">Your workout schedule, and the contents of routines in your records or schedule</td><td data-l="Why we use it">To choose what to change next</td></tr><tr><td data-l="Information">Survey answers: what you want, your experience, the area you want to focus on, and how much time you have</td><td data-l="Why we use it">To match your goals</td></tr><tr><td data-l="Information">Whether you applied the coaching you received</td><td data-l="Why we use it">To reflect it in your next coaching</td></tr><tr><td data-l="Information">Language, time zone, when you asked for coaching, and whether you subscribe</td><td data-l="Why we use it">To send coaching in the right language at the right time</td></tr><tr><td data-l="Information">An anonymous login ID made by the app, and your IP address when you connect</td><td data-l="Why we use it">To keep your records separate from other people's</td></tr></tbody></table>
+<p>We don't send the names you give your routines or the moves you create. Moves you create are sent only as numbers.</p>
+<h3>If you contact us</h3>
+<p>We receive your message, the time you sent it, your type of phone (iPhone or Android) and an ID that tells phones apart in the app (the Android ID, or the identifier for vendor on iOS). We use these to read your message and to know when messages come from the same person. If you include contact details so we can reply, they are stored too.</p>
+<h3>Information collected automatically while you use the app</h3>
+<table><thead><tr><th scope="col">Information</th><th scope="col">Why we use it</th></tr></thead><tbody><tr><td data-l="Information">Screens you view, workouts started and finished, how you said a workout felt, what you bought and its price, your type of pass, device type and operating system, approximate region, an app installation ID, and the advertising ID (on iPhone, only if you allow tracking)</td><td data-l="Why we use it">To understand how the app is used and improve it</td></tr><tr><td data-l="Information">The type and location of errors, device type and operating system, and an app installation ID</td><td data-l="Why we use it">To fix errors</td></tr><tr><td data-l="Information">Advertising ID (on iPhone, only if you allow tracking), IP address, device information, ads you see or tap, and app error and performance information</td><td data-l="Why we use it">To show ads, check that they work properly and prevent invalid clicks</td></tr></tbody></table>
+<p>Usage statistics don't include the names of your routines or moves, or anything you write. We don't show ads to people who subscribe or who bought the earlier PRO.</p>
+<h3>Routines made in earlier versions</h3>
+<p>Versions up to 3.2.1 stored routines you created or shared on our server: the name and contents, when they were made, and an ID that tells phones apart. This was meant for opening shared links and improving the app. From version 4.0.0 we no longer store them. Earlier versions did not send your workout records either.</p>
+<h3>Payments</h3>
+<p>Apple App Store and Google Play process payments. We don't receive payment details such as card numbers. The app checks what you bought on your phone. What you bought and its price are also included in usage statistics.</p>
+<h3>Sharing a routine</h3>
+<p>When you share a routine, its name and contents are inside the link. We don't store them on a server, but anyone with the link can see them.</p>
+<h2 id="en-2">2. How long we keep it</h2>
+<table><thead><tr><th scope="col">Information</th><th scope="col">How long</th></tr></thead><tbody><tr><td data-l="Information">Workout records sent for coaching</td><td data-l="How long">Until you turn off coaching or use "Delete my data". Deleted if we don't hear from your app for more than 60 days</td></tr><tr><td data-l="Information">Coaching you received</td><td data-l="How long">Until you use "Delete my data". Deleted if we don't hear from your app for more than 60 days</td></tr><tr><td data-l="Information">Anonymous login ID</td><td data-l="How long">Until you use "Delete my data". Once your workout records are deleted, the ID alone doesn't tell us who you are</td></tr><tr><td data-l="Information">Messages to us</td><td data-l="How long">3 years from the day we receive them (consumer complaint records under Korean e-commerce law)</td></tr><tr><td data-l="Information">Routines stored by earlier versions</td><td data-l="How long">As long as needed to open earlier shared links. We delete them right away if you ask</td></tr><tr><td data-l="Information">Usage statistics</td><td data-l="How long">14 months</td></tr><tr><td data-l="Information">Error records</td><td data-l="How long">90 days</td></tr></tbody></table>
+<p>If your subscription ends, we keep your records until you turn off coaching. When the period ends or the information is no longer needed, we delete it so that it can't be recovered.</p>
+<h2 id="en-3">3. Companies that help us</h2>
+<p>We use these companies to run the app.</p>
+<table><thead><tr><th scope="col">Company</th><th scope="col">What it does</th></tr></thead><tbody><tr><td data-l="Company">Google (Firebase)</td><td data-l="What it does">Stores coaching records, messages and routines from earlier versions, anonymous login, usage statistics, error records</td></tr><tr><td data-l="Company">Google (AdMob)</td><td data-l="What it does">Shows ads</td></tr><tr><td data-l="Company">Anthropic (Claude)</td><td data-l="What it does">Writes part of the coaching</td></tr><tr><td data-l="Company">Discord</td><td data-l="What it does">Tells us when a new message arrives</td></tr></tbody></table>
+<p>When Google shows ads, it may use the information it receives under its own policy. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Other than this, we don't give your information to anyone unless the law requires it.</p>
+<h3>What we send to AI</h3>
+<p>AI writes part of the coaching, and a person checks it before it is sent. We send the AI <b>only the summary it needs to write</b>, such as how many times you worked out last week, the moves and reps to change, and your survey answers. We don't send your anonymous login ID or names you made up.</p>
+<h2 id="en-4">4. Information sent to other countries</h2>
+<p>Coaching records, messages and routines from earlier versions are stored on Google servers in Seoul, South Korea. If you live outside South Korea, this means they are sent there. The information below is sent over the internet to other countries.</p>
+<table><thead><tr><th scope="col">Recipient</th><th scope="col">Country</th><th scope="col">Information</th><th scope="col">When</th><th scope="col">How long</th></tr></thead><tbody><tr><td data-l="Recipient">Google LLC (anonymous login)</td><td data-l="Country">United States</td><td data-l="Information">Anonymous login ID, IP address</td><td data-l="When">When you agree to coaching and when coaching is sent or received</td><td data-l="How long">IP address for a few weeks; the ID within 180 days after deletion</td></tr><tr><td data-l="Recipient">Google LLC (statistics, errors)</td><td data-l="Country">United States and other countries where Google has facilities</td><td data-l="Information">The usage and error information above</td><td data-l="When">When you use the app</td><td data-l="How long">Same as in section 2</td></tr><tr><td data-l="Recipient">Google LLC (ads)</td><td data-l="Country">United States and other countries where Google has facilities</td><td data-l="Information">The ad information above</td><td data-l="When">When you see ads</td><td data-l="How long">Under Google's policy</td></tr><tr><td data-l="Recipient">Anthropic, PBC</td><td data-l="Country">United States</td><td data-l="Information">The summary needed to write coaching</td><td data-l="When">When coaching is made</td><td data-l="How long">Up to 30 days</td></tr><tr><td data-l="Recipient">Discord Inc.</td><td data-l="Country">United States</td><td data-l="Information">Your message, the time you sent it, your type of phone and its ID</td><td data-l="When">When you send a message</td><td data-l="How long">3 years from the day we receive it</td></tr></tbody></table>
+<p>If you don't agree to coaching, or turn it off in Settings, the anonymous login information and the coaching summary are not sent. If you don't send us a message, nothing goes to Discord.</p>
+<h2 id="en-5">5. Seeing, correcting and deleting your information</h2>
+<ul><li><b>Turn off coaching:</b> Turning it off in Settings deletes the workout records you sent to our server, and we stop sending them.</li><li><b>Delete my data:</b> This option in Settings deletes all workout records and coaching on our server.</li><li><b>Routines stored by earlier versions:</b> Email us the routine's name and when you made it, or its shared link, and we will find and delete it.</li><li><b>Records on your phone:</b> Delete them one by one in the app, or delete the app.</li><li><b>Personalized ads:</b> You can delete your advertising ID or turn off tracking in your phone's settings. Where consent is required, you can also change your choice in the app's Settings.</li><li><b>Other requests:</b> Contact us at the address below and we will check and respond. Because there is no sign-up, we may ask when you sent a message and what it said, so we can tell which information is yours.</li></ul>
+<p>Deleting your information does not cancel your subscription. Cancel it separately in the App Store or Google Play.</p>
+<h2 id="en-6">6. Children</h2>
+<p>The app is not made for children under 14, and we don't knowingly collect their information. If we learn that we have, we delete it right away.</p>
+<h2 id="en-7">7. How we keep it safe</h2>
+<ul><li>Information is encrypted when it is sent.</li><li>Other users can’t see your coaching records. In the app, only your own anonymous ID can read and delete them.</li><li>When we make coaching, records are downloaded briefly to the operator's computer, and only the operator can see them.</li></ul>
+<h2 id="en-8">8. Contact</h2>
+<ul><li>Privacy officer: 최정심 (Jeongsim Choi, Representative)</li><li>Email: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>Business: Just Init (딸깍공방), Business Registration No. 524-44-01023 (South Korea)</li></ul>
+<p>In South Korea, you can also get help from these organizations.</p>
+<ul><li>Personal Information Infringement Report Center: 118, privacy.kisa.or.kr</li><li>Personal Information Dispute Mediation Committee: 1833-6972, www.kopico.go.kr</li><li>Supreme Prosecutors' Office: 1301, www.spo.go.kr</li><li>National Police Agency: 182, ecrm.cyber.go.kr</li></ul>
+<h2 id="en-9">9. Changes</h2>
+<p>If this policy changes, we will post the change on this page at least 7 days before it takes effect. We will post changes that are important or unfavorable to you at least 30 days before.</p>
+<p>Effective date: January 3, 2027</p>
+<footer><a href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a><a href="mailto:justinit.service@gmail.com">Contact</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+<div class="doc" lang="ja" data-title="マイマンティ プライバシーポリシー">
+<nav class="top"><a class="brand" href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a></nav>
+<h1>マイマンティ プライバシーポリシー</h1>
+<p>マイマンティ（以下「アプリ」）を作るJust Initが、どの情報を何のために使い、いつ削除するかをお知らせします。</p>
+<ul><li>会員登録やログインなしで使えるアプリです。名前、電話番号、メールアドレスはお聞きしません。</li><li>ルーティン、予定、運動記録はスマートフォンに保存します。マンティのコーチングを受けることに同意したときだけ、運動記録をサーバーに送ります。</li><li>個人情報を販売しません。</li></ul>
 
-    <div class="callout">
-      <b>먼저, 짧게 요약하면</b>
-      내가만든트레이너는 <b>회원가입도, 로그인도 없습니다.</b> 이름·이메일·전화번호를 받지 않습니다.
-      이용자가 만든 운동과 수행 기록은 <b>이용자의 기기 안에</b> 저장되며 회사 서버로 전송되지 않습니다.
-      다만 <b>운동을 공유</b>하거나 <b>문의를 보낼 때</b>, 그리고 <b>광고·오류 분석</b>을 위해 아래에 적은 정보가 처리됩니다.
-    </div>
-
-    <nav class="toc">
-      <b>목차</b>
-      <ol>
-        <li><a href="#a1">처리 목적</a></li>
-        <li><a href="#a2">처리하는 항목</a></li>
-        <li><a href="#a3">기기에 저장되는 정보</a></li>
-        <li><a href="#a4">보유 및 이용 기간</a></li>
-        <li><a href="#a5">제3자 제공</a></li>
-        <li><a href="#a6">처리의 위탁 및 국외 이전</a></li>
-        <li><a href="#a7">광고 식별자</a></li>
-        <li><a href="#a8">정보주체의 권리</a></li>
-        <li><a href="#a9">파기 절차</a></li>
-        <li><a href="#a10">안전성 확보 조치</a></li>
-        <li><a href="#a11">만 14세 미만 아동</a></li>
-        <li><a href="#a12">개인정보 보호책임자</a></li>
-        <li><a href="#a13">권익침해 구제</a></li>
-        <li><a href="#a14">방침의 변경</a></li>
-      </ol>
-    </nav>
-
-    <section class="art" id="a1">
-      <h2><span class="n">1.</span>개인정보의 처리 목적</h2>
-      <p>딸깍공방(Just Init, 이하 <b>'회사'</b>)은 「개인정보 보호법」 제30조에 따라 <b>'내가만든트레이너'</b>(약칭 '내만트', 이하 <b>'서비스'</b>)의 개인정보 처리방침을 다음과 같이 수립·공개합니다. 회사는 다음의 목적을 위해서만 개인정보를 처리하며, 목적이 변경되는 경우 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
-      <ul>
-        <li>운동 공유 기능의 제공 (공유 링크의 생성과 열람)</li>
-        <li>문의 접수 및 답변, 불편 사항의 확인</li>
-        <li>앱 오류 진단 및 서비스 품질 개선</li>
-        <li>이용 통계 분석을 통한 기능 개선</li>
-        <li>광고의 게재 (PRO 미구매 이용자에 한함)</li>
-      </ul>
-    </section>
-
-    <section class="art" id="a2">
-      <h2><span class="n">2.</span>처리하는 개인정보의 항목</h2>
-      <p>회사는 이름, 생년월일, 전화번호, 주소, 이메일 주소 등 <b>이용자를 직접 식별할 수 있는 정보를 수집하지 않습니다.</b> 서비스 이용 과정에서 아래 정보가 처리됩니다.</p>
-      <table>
-        <thead>
-          <tr><th>구분</th><th>항목</th><th>수집 시점</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>운동 공유</td>
-            <td>공유하는 운동의 구성 정보(운동 제목, 블록 종류·순서·시간·횟수, 동작 이름)</td>
-            <td>이용자가 공유 버튼을 눌렀을 때</td>
-          </tr>
-          <tr>
-            <td>문의하기</td>
-            <td>문의 내용, 기기 식별자, 접수 시각</td>
-            <td>이용자가 문의를 보냈을 때</td>
-          </tr>
-          <tr>
-            <td>오류 진단</td>
-            <td>기기 모델·운영체제 버전, 앱 버전, 오류 발생 시점의 로그와 스택 트레이스</td>
-            <td>앱에 오류가 발생했을 때 (자동)</td>
-          </tr>
-          <tr>
-            <td>이용 통계</td>
-            <td>앱 실행·화면 이동 등 익명화된 이벤트 기록, 기기 및 국가·언어 정보</td>
-            <td>앱 이용 중 (자동)</td>
-          </tr>
-          <tr>
-            <td>광고</td>
-            <td>광고 식별자(IDFA / 광고 ID), 기기 및 네트워크 정보</td>
-            <td>광고가 노출될 때 (자동)</td>
-          </tr>
-          <tr>
-            <td>결제</td>
-            <td>구매 완료 여부 (결제 수단·카드 정보는 회사가 보관하지 않으며 오픈마켓이 처리)</td>
-            <td>PRO 결제 시</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>문의하기 기능은 자유 입력란이므로, 이용자가 직접 이메일 주소 등을 적어 보내는 경우 그 내용이 문의 내역에 함께 저장됩니다. 답변에 필요한 최소한의 정보만 적어 주시기 바랍니다.</p>
-    </section>
-
-    <section class="art" id="a3">
-      <h2><span class="n">3.</span>기기에만 저장되는 정보</h2>
-      <p>다음 정보는 이용자의 기기 안에만 저장되며 회사 서버로 전송되지 않습니다.</p>
-      <ul>
-        <li>이용자가 만든 운동과 블록 구성</li>
-        <li>운동 수행 기록 및 통계 (완료 횟수, 수행 시간, 달력 기록)</li>
-        <li>음성 안내·볼륨·배경 음악 등 앱 설정값</li>
-        <li>중단한 운동의 이어서 하기 지점</li>
-      </ul>
-      <p>따라서 앱을 삭제하거나 기기를 초기화하면 위 정보는 삭제되며 회사가 이를 복구해 드릴 수 없습니다.</p>
-    </section>
-
-    <section class="art" id="a4">
-      <h2><span class="n">4.</span>보유 및 이용 기간</h2>
-      <ul>
-        <li><b>공유된 운동 정보</b>: 공유 기능이 유지되는 동안 보관하며, 이용자가 삭제를 요청하면 지체 없이 파기합니다.</li>
-        <li><b>문의 내용</b>: 접수일로부터 <b>3년</b> 보관 후 파기합니다. (「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 소비자 불만 및 분쟁처리 기록)</li>
-        <li><b>오류 로그 및 이용 통계</b>: 수집일로부터 <b>최대 14개월</b> 보관 후 자동 삭제됩니다.</li>
-        <li><b>기기에 저장된 정보</b>: 이용자가 삭제하거나 앱을 삭제할 때까지 보관됩니다.</li>
-      </ul>
-    </section>
-
-    <section class="art" id="a5">
-      <h2><span class="n">5.</span>개인정보의 제3자 제공</h2>
-      <p>회사는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 다음의 경우는 예외로 합니다.</p>
-      <ul>
-        <li>이용자가 사전에 동의한 경우</li>
-        <li>법령의 규정에 따르거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
-      </ul>
-      <p>이용자가 직접 만든 공유 링크를 통해 운동 구성이 다른 사람에게 열람되는 것은 이용자의 선택에 따른 것이며, 회사가 제3자에게 제공하는 것이 아닙니다.</p>
-    </section>
-
-    <section class="art" id="a6">
-      <h2><span class="n">6.</span>개인정보 처리의 위탁 및 국외 이전</h2>
-      <p>회사는 안정적인 서비스 제공을 위해 다음과 같이 처리 업무를 위탁하고 있으며, 수탁자의 서버가 국외에 있어 정보가 국외로 이전됩니다.</p>
-      <table>
-        <thead>
-          <tr><th>수탁자</th><th>위탁 업무</th><th>이전 국가 · 시점</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Google LLC<br />(Cloud Firestore)</td>
-            <td>공유된 운동 정보 및 문의 내용의 저장</td>
-            <td>미국 · 공유·문의 시 네트워크를 통해 전송</td>
-          </tr>
-          <tr>
-            <td>Google LLC<br />(Firebase Analytics · Crashlytics)</td>
-            <td>이용 통계 분석 및 오류 진단</td>
-            <td>미국 · 앱 이용 중 자동 전송</td>
-          </tr>
-          <tr>
-            <td>Google LLC<br />(AdMob)</td>
-            <td>광고 게재 및 성과 측정</td>
-            <td>미국 · 광고 노출 시 자동 전송</td>
-          </tr>
-          <tr>
-            <td>Discord Inc.</td>
-            <td>접수된 문의 내용의 담당자 알림</td>
-            <td>미국 · 문의 접수 시 전송</td>
-          </tr>
-          <tr>
-            <td>Apple Inc. / Google LLC</td>
-            <td>앱 배포 및 인앱 결제 처리</td>
-            <td>미국 · 결제 시</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>이전 항목은 제2조에 기재한 각 목적별 수집 항목과 같으며, 보유·이용 기간은 위탁 목적 달성 시 또는 제4조의 기간까지입니다. 회사는 위탁계약 체결 시 개인정보가 안전하게 관리될 수 있도록 필요한 사항을 규정하고 수탁자를 감독합니다.</p>
-      <p>이용자는 국외 이전을 거부할 수 있으며, 이 경우 앱을 삭제함으로써 정보 전송을 중단할 수 있습니다. 다만 오류 진단·통계 기능이 제한되어 서비스 개선에 반영되지 않을 수 있습니다.</p>
-    </section>
-
-    <section class="art" id="a7">
-      <h2><span class="n">7.</span>광고 식별자와 맞춤형 광고</h2>
-      <p>서비스는 무료 이용자에게 Google AdMob을 통해 광고를 게재하며, 이 과정에서 기기의 광고 식별자가 사용될 수 있습니다. 이용자는 다음 방법으로 맞춤형 광고를 제한할 수 있습니다.</p>
-      <ul>
-        <li><b>iOS</b>: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적 — 앱의 추적 요청 허용 끄기</li>
-        <li><b>Android</b>: 설정 &gt; Google &gt; 광고 — 광고 ID 삭제 또는 맞춤 광고 선택 해제</li>
-        <li><b>PRO 구매</b>: 광고가 표시되지 않습니다.</li>
-      </ul>
-      <p>서비스는 이용자의 이용 정보를 저장하고 수시로 불러오는 '쿠키'를 앱 내에서 사용하지 않습니다.</p>
-    </section>
-
-    <section class="art" id="a8">
-      <h2><span class="n">8.</span>정보주체의 권리와 행사 방법</h2>
-      <p>이용자는 언제든지 회사에 대해 개인정보의 <b>열람·정정·삭제·처리정지</b>를 요청할 수 있습니다.</p>
-      <ul>
-        <li>기기에 저장된 운동과 기록은 앱 안에서 직접 삭제할 수 있습니다.</li>
-        <li>공유한 운동의 삭제, 문의 내역의 삭제는 아래 이메일로 요청해 주시면 지체 없이 처리합니다. 회원 식별 정보를 받지 않으므로, 요청 시 공유 링크 주소나 문의를 보낸 시점을 알려주시면 확인이 빠릅니다.</li>
-        <li>권리 행사는 법정대리인이나 위임을 받은 자를 통해서도 할 수 있습니다.</li>
-      </ul>
-    </section>
-
-    <section class="art" id="a9">
-      <h2><span class="n">9.</span>개인정보의 파기</h2>
-      <p>회사는 보유 기간이 지나거나 처리 목적이 달성되어 개인정보가 불필요하게 되었을 때에는 <b>지체 없이(사유 발생일로부터 5일 이내)</b> 해당 정보를 파기합니다. 전자적 파일 형태로 저장된 정보는 복구할 수 없는 기술적 방법으로 영구 삭제합니다.</p>
-    </section>
-
-    <section class="art" id="a10">
-      <h2><span class="n">10.</span>개인정보의 안전성 확보 조치</h2>
-      <ul>
-        <li>개인정보 취급 인원의 최소화 및 담당자 교육</li>
-        <li>전송 구간 암호화(HTTPS/TLS) 적용</li>
-        <li>서버 접근 권한의 최소 부여 및 접근 기록 관리</li>
-        <li>수집 항목의 최소화 — 식별 가능한 정보를 애초에 받지 않는 설계</li>
-      </ul>
-    </section>
-
-    <section class="art" id="a11">
-      <h2><span class="n">11.</span>만 14세 미만 아동의 개인정보</h2>
-      <p>서비스는 만 14세 미만 아동을 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 만 14세 미만 아동의 정보가 수집된 사실이 확인되면 지체 없이 파기합니다.</p>
-    </section>
-
-    <section class="art" id="a12">
-      <h2><span class="n">12.</span>개인정보 보호책임자</h2>
-      <ul>
-        <li>성명: 최정심 (대표)</li>
-        <li>이메일: <a href="mailto:justinit.service@gmail.com" style="color:#b795ff">justinit.service@gmail.com</a></li>
-        <li>상호: Just Init (딸깍공방) · 사업자등록번호 524-44-01023</li>
-      </ul>
-      <p>개인정보 처리와 관련한 문의, 불만 처리, 피해 구제에 관한 사항은 위 연락처 또는 앱 내 <b>설정 &gt; 문의하기</b>로 접수해 주시면 지체 없이 답변드립니다.</p>
-    </section>
-
-    <section class="art" id="a13">
-      <h2><span class="n">13.</span>권익침해 구제 방법</h2>
-      <ul>
-        <li>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</li>
-        <li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li>
-        <li>대검찰청 사이버수사과: 1301 (www.spo.go.kr)</li>
-        <li>경찰청 사이버수사국: 182 (ecrm.cyber.go.kr)</li>
-      </ul>
-    </section>
-
-    <section class="art" id="a14">
-      <h2><span class="n">14.</span>개인정보처리방침의 변경</h2>
-      <p>본 개인정보처리방침은 2026년 9월 1일부터 적용됩니다. 내용이 추가·삭제·수정되는 경우 변경 사항의 시행 7일 전부터 앱 내 공지 또는 본 페이지를 통해 안내합니다.</p>
-    </section>
-
-    <hr />
-  </div>
+<nav class="toc" aria-label="目次"><b>目次</b><ol><li><a href="#ja-1">どの情報を何のために使うか</a></li><li><a href="#ja-2">いつまで保管するか</a></li><li><a href="#ja-3">業務を委託する会社</a></li><li><a href="#ja-4">海外に送る情報</a></li><li><a href="#ja-5">自分の情報を確認、訂正、削除するには</a></li><li><a href="#ja-6">子どもについて</a></li><li><a href="#ja-7">安全に守る方法</a></li><li><a href="#ja-8">お問い合わせ先</a></li><li><a href="#ja-9">変更するとき</a></li></ol></nav>
+<h2 id="ja-1">1. どの情報を何のために使うか</h2>
+<h3>スマートフォンだけに保存する情報</h3>
+<p>ルーティン、予定、運動記録、レベルと能力値、アプリの設定はスマートフォンに保存します。アプリを削除すると、いっしょに消えます。スマートフォンのバックアップをオンにしている場合は、AppleやGoogleのバックアップに含まれることがあります。</p>
+<h3>マンティのコーチングに同意した方の情報</h3>
+<p>同意しなければ送りません。コーチング以外の機能はそのまま使えます。</p>
+<table><thead><tr><th scope="col">情報</th><th scope="col">使う理由</th></tr></thead><tbody><tr><td data-l="情報">直近38日間の運動記録：日付と時刻、行った運動と回数、かかった時間、運動の感想として選んだ答え</td><td data-l="使う理由">記録に合うコーチングを作るため</td></tr><tr><td data-l="情報">運動の予定と、記録や予定に入っているルーティンの内容</td><td data-l="使う理由">次の運動で変えることを選ぶため</td></tr><tr><td data-l="情報">アンケートの回答：かなえたいこと、運動の経験、重点を置きたい部位、運動できる時間</td><td data-l="使う理由">目標に合わせるため</td></tr><tr><td data-l="情報">受け取ったコーチングを取り入れたかどうか</td><td data-l="使う理由">次のコーチングに反映するため</td></tr><tr><td data-l="情報">言語、タイムゾーン、コーチングを申し込んだ日時、サブスクに登録中かどうか</td><td data-l="使う理由">合った言語と時刻で届けるため</td></tr><tr><td data-l="情報">アプリが作った匿名のログイン番号と、接続時のIPアドレス</td><td data-l="使う理由">ほかの人の記録と混ざらないようにするため</td></tr></tbody></table>
+<p>ルーティンに付けた名前と、自分で作った運動の名前は送りません。自分で作った運動は番号だけで送ります。</p>
+<h3>お問い合わせを送った方の情報</h3>
+<p>お問い合わせの内容、送信した時刻、スマートフォンの種類（iPhoneかAndroidか）、アプリでスマートフォンを区別する番号（Android IDまたはiOSのベンダー識別子）を受け取ります。お問い合わせを確認し、同じ方からのものかを知るために使います。返信のために連絡先を書いた場合は、その内容も保存されます。</p>
+<h3>アプリの利用中に自動で集まる情報</h3>
+<table><thead><tr><th scope="col">情報</th><th scope="col">使う理由</th></tr></thead><tbody><tr><td data-l="情報">見た画面、運動の開始と完了、運動の感想として選んだ答え、購入した商品と価格、利用プランの種類、機種とOS、おおよその地域、アプリのインストールを区別する番号、広告ID（iPhoneでは、トラッキングを許可した場合のみ）</td><td data-l="使う理由">アプリの使われ方を集計し、改善するため</td></tr><tr><td data-l="情報">エラーの種類と発生した場所、機種とOS、アプリのインストールを区別する番号</td><td data-l="使う理由">エラーを直すため</td></tr><tr><td data-l="情報">広告ID（iPhoneでは、トラッキングを許可した場合のみ）、IPアドレス、端末の情報、広告の表示とタップ、アプリのエラーと動作性能の情報</td><td data-l="使う理由">広告を表示し、正しく動くかを確かめ、不正なクリックを防ぐため</td></tr></tbody></table>
+<p>利用統計に、ルーティンや運動の名前、自分で書いた文章は含めません。サブスクに登録中の方と、以前のPROを購入した方には広告を表示しません。</p>
+<h3>以前のアプリで作ったルーティン</h3>
+<p>3.2.1までのアプリは、新しく作ったり共有したりしたルーティンの名前と内容、作った時刻、スマートフォンを区別する番号をサーバーに保存していました。共有リンクを開くことと、アプリの改善に使うためのものです。4.0.0からは保存しません。運動記録は、以前のアプリでも送っていません。</p>
+<h3>お支払い</h3>
+<p>お支払いはApple App StoreとGoogle Playが処理します。カード番号などの支払い情報は受け取りません。何を購入したかはスマートフォンの中で確認します。購入した商品と価格は、利用統計にも含まれます。</p>
+<h3>ルーティンの共有</h3>
+<p>友だちに送るリンクの中に、ルーティンの名前と内容が入っています。サーバーには保存しませんが、リンクを受け取った人はだれでも見られます。</p>
+<h2 id="ja-2">2. いつまで保管するか</h2>
+<table><thead><tr><th scope="col">情報</th><th scope="col">保管期間</th></tr></thead><tbody><tr><td data-l="情報">コーチングのために送った運動記録</td><td data-l="保管期間">コーチングをオフにするか「データを削除」を行うまで。アプリからの通信が60日を超えてない場合は削除します</td></tr><tr><td data-l="情報">受け取ったコーチング</td><td data-l="保管期間">「データを削除」を行うまで。アプリからの通信が60日を超えてない場合は削除します</td></tr><tr><td data-l="情報">匿名のログイン番号</td><td data-l="保管期間">「データを削除」を行うまで。運動記録を削除したあとに残る番号だけでは、だれのものかわかりません</td></tr><tr><td data-l="情報">お問い合わせ</td><td data-l="保管期間">受け取った日から3年（韓国の電子商取引法による消費者の苦情の記録）</td></tr><tr><td data-l="情報">以前のアプリで保存したルーティン</td><td data-l="保管期間">以前の共有リンクを開くために必要な間。削除のご依頼があればすぐに削除します</td></tr><tr><td data-l="情報">利用統計</td><td data-l="保管期間">14か月</td></tr><tr><td data-l="情報">エラーの記録</td><td data-l="保管期間">90日</td></tr></tbody></table>
+<p>サブスクが終わっても、コーチングをオフにするまでは記録を保管します。期間が終わった情報や必要がなくなった情報は、復元できないように削除します。</p>
+<h2 id="ja-3">3. 業務を委託する会社</h2>
+<p>アプリを運営するため、次の会社に業務を委託しています。</p>
+<table><thead><tr><th scope="col">委託先</th><th scope="col">業務の内容</th></tr></thead><tbody><tr><td data-l="委託先">Google（Firebase）</td><td data-l="業務の内容">コーチングの記録、お問い合わせ、以前のアプリで保存したルーティンの保管、匿名ログイン、利用統計、エラーの記録</td></tr><tr><td data-l="委託先">Google（AdMob）</td><td data-l="業務の内容">広告の表示</td></tr><tr><td data-l="委託先">Anthropic（Claude）</td><td data-l="業務の内容">コーチングの文章の一部の作成</td></tr><tr><td data-l="委託先">Discord</td><td data-l="業務の内容">新しいお問い合わせを運営者に知らせること</td></tr></tbody></table>
+<p>広告を表示するとき、Googleは受け取った情報を自社のポリシーに従って使うことがあります。<a href="https://policies.google.com/technologies/partner-sites">Googleのサービスを使うアプリから得た情報の利用方法</a>をご覧ください。このほか、法律で求められた場合を除き、ほかに提供しません。</p>
+<h3>AIに送るもの</h3>
+<p>コーチングの文章の一部はAIが書き、送る前に人が確認します。AIには、先週の運動回数、変える運動と回数、アンケートの回答など、<b>文章を書くのに必要な要約だけ</b>を送ります。匿名のログイン番号と、自分で付けた名前は送りません。</p>
+<h2 id="ja-4">4. 海外に送る情報</h2>
+<p>コーチングの記録、お問い合わせ、以前のアプリで保存したルーティンは、韓国（ソウル）にあるGoogleのサーバーに保管します。韓国の外でお使いの場合は、これらの情報が韓国に送られます。次の情報は、インターネットを通じてほかの国に送られます。</p>
+<table><thead><tr><th scope="col">受け取る会社</th><th scope="col">国</th><th scope="col">送る情報</th><th scope="col">送るとき</th><th scope="col">保管期間</th></tr></thead><tbody><tr><td data-l="受け取る会社">Google LLC（匿名ログイン）</td><td data-l="国">アメリカ</td><td data-l="送る情報">匿名のログイン番号、IPアドレス</td><td data-l="送るとき">コーチングに同意したときと、コーチングを送受信するとき</td><td data-l="保管期間">IPアドレスは数週間、番号は削除後180日以内</td></tr><tr><td data-l="受け取る会社">Google LLC（統計、エラー）</td><td data-l="国">アメリカなど、Googleの施設がある国</td><td data-l="送る情報">上記の利用統計とエラーの情報</td><td data-l="送るとき">アプリを使うとき</td><td data-l="保管期間">2の表と同じ</td></tr><tr><td data-l="受け取る会社">Google LLC（広告）</td><td data-l="国">アメリカなど、Googleの施設がある国</td><td data-l="送る情報">上記の広告の情報</td><td data-l="送るとき">広告を見るとき</td><td data-l="保管期間">Googleのポリシーに従う</td></tr><tr><td data-l="受け取る会社">Anthropic, PBC</td><td data-l="国">アメリカ</td><td data-l="送る情報">コーチングの文章を書くのに必要な要約</td><td data-l="送るとき">コーチングを作るとき</td><td data-l="保管期間">最長30日</td></tr><tr><td data-l="受け取る会社">Discord Inc.</td><td data-l="国">アメリカ</td><td data-l="送る情報">お問い合わせの内容、送信した時刻、スマートフォンの種類と区別する番号</td><td data-l="送るとき">お問い合わせを送るとき</td><td data-l="保管期間">受け取った日から3年</td></tr></tbody></table>
+<p>コーチングに同意しないか、設定でオフにすると、匿名ログインの情報とコーチングの要約は送りません。お問い合わせを送らなければ、Discordに送られる情報もありません。</p>
+<h2 id="ja-5">5. 自分の情報を確認、訂正、削除するには</h2>
+<ul><li><b>コーチングをオフにする：</b> 設定でオフにすると、サーバーに送った運動記録を削除し、それ以降は送りません。</li><li><b>データを削除：</b> 設定で行うと、サーバーの運動記録と受け取ったコーチングをすべて削除します。</li><li><b>以前のアプリで保存したルーティン：</b> ルーティンの名前と作った時期、または共有リンクを下のメールアドレスに送っていただければ、探して削除します。</li><li><b>スマートフォンの記録：</b> アプリで一つずつ削除するか、アプリを削除してください。</li><li><b>パーソナライズ広告：</b> スマートフォンの設定で広告IDを削除したり、トラッキングをオフにしたりできます。同意が必要な国では、アプリの設定でも変更できます。</li><li><b>そのほかのご依頼：</b> 下の連絡先に送っていただければ、確認して対応します。会員登録のないアプリのため、どなたの情報かわかるように、お問い合わせを送った日時と内容をお聞きすることがあります。</li></ul>
+<p>情報を削除しても、サブスクは解約されません。App StoreまたはGoogle Playのサブスクリプション管理から解約してください。</p>
+<h2 id="ja-6">6. 子どもについて</h2>
+<p>14歳未満の子ども向けのアプリではなく、子どもの情報と知りながら集めることはありません。集めたことがわかったときは、すぐに削除します。</p>
+<h2 id="ja-7">7. 安全に守る方法</h2>
+<ul><li>情報を送受信するときは暗号化します。</li><li>コーチングの記録は、ほかの利用者には見えません。アプリからは、本人の匿名の番号でだけ読んだり削除したりできます。</li><li>コーチングを作るときは、運営者のコンピューターに記録を一時的にダウンロードします。見られるのは運営者だけです。</li></ul>
+<h2 id="ja-8">8. お問い合わせ先</h2>
+<ul><li>個人情報保護責任者：최정심（Jeongsim Choi、代表）</li><li>メール：<a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>事業者：Just Init（딸깍공방）、事業者登録番号 524-44-01023（韓国）</li></ul>
+<p>韓国では、次の機関にも相談できます。</p>
+<ul><li>個人情報侵害申告センター：118、privacy.kisa.or.kr</li><li>個人情報紛争調停委員会：1833-6972、www.kopico.go.kr</li><li>最高検察庁：1301、www.spo.go.kr</li><li>警察庁：182、ecrm.cyber.go.kr</li></ul>
+<h2 id="ja-9">9. 変更するとき</h2>
+<p>内容を変えるときは、施行の7日前までにこのページでお知らせします。利用者に不利な変更や重要な変更は、30日前までにお知らせします。</p>
+<p>施行日：2027年1月3日</p>
+<footer><a href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a><a href="mailto:justinit.service@gmail.com">お問い合わせ</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="links">
-      <a href="./">내가만든트레이너</a>
-      <a href="./terms">이용약관</a>
-      <a href="./privacy">개인정보처리방침</a>
-      <a href="./license">오픈소스 라이선스</a>
-      <a href="mailto:justinit.service@gmail.com">문의하기</a>
-    </div>
-    <p>Just Init · 대표 최정심 · 사업자등록번호 524-44-01023</p>
-    <p>이메일 justinit.service@gmail.com · 전화 010-6822-9802</p>
-    <p style="margin-top:12px">Copyright © Just Init. All rights reserved.</p>
-  </div>
-</footer>
-
+<script>
+{
+  const docs = [...document.querySelectorAll('.doc')];
+  const picks = [...document.querySelectorAll('.pick a')];
+  const langs = docs.map((d) => d.lang);
+  // 주소에 적힌 언어, 목차 링크의 언어, 휴대폰의 언어 순서로 고른다. 없는 언어면 영어.
+  const wanted = () => {
+    const asked = [new URLSearchParams(location.search).get('lang'), location.hash.slice(1, 3)];
+    const phone = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2).toLowerCase());
+    return [...asked, ...phone].find((l) => langs.includes(l)) || 'en';
+  };
+  const show = (lang) => {
+    for (const d of docs) d.hidden = d.lang !== lang;
+    for (const p of picks) p.dataset.lang === lang ? p.setAttribute('aria-current', 'page') : p.removeAttribute('aria-current');
+    document.documentElement.lang = lang;
+    document.title = docs.find((d) => d.lang === lang).dataset.title;
+  };
+  for (const p of picks) p.addEventListener('click', (e) => {
+    e.preventDefault();
+    history.replaceState(null, '', '?lang=' + p.dataset.lang);
+    show(p.dataset.lang);
+    scrollTo(0, 0);
+  });
+  show(wanted());
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
 </body>
 </html>
