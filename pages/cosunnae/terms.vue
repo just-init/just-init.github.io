@@ -25,7 +25,7 @@
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">3. 계정</h2>
           <ul class="list-disc pl-5 space-y-1">
-            <li>서비스는 로그인 없이도 쓸 수 있습니다. 유료 상품도 로그인 없이 구매할 수 있으며, 문의를 남기거나 스티커 시트를 공유할 때에는 Google, Apple 또는 카카오 계정으로 로그인해야 합니다.</li>
+            <li>서비스는 로그인 없이도 쓸 수 있습니다. 유료 상품도 로그인 없이 구매할 수 있으며, 문의를 남기거나 스티커 시트를 공유하거나 실물 스티커를 주문할 때에는 Google, Apple 또는 카카오 계정으로 로그인해야 합니다.</li>
             <li>이용자는 자신의 계정을 직접 관리해야 하며, 타인의 계정을 쓰면 안 됩니다.</li>
             <li>이용자는 언제든지 앱의 내 정보 → 계정 삭제에서 계정을 삭제할 수 있습니다.</li>
           </ul>
@@ -70,7 +70,7 @@
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">7. 이용자의 사진과 결과물</h2>
           <ul class="list-disc pl-5 space-y-1">
-            <li>이용자가 고른 사진과 만든 스티커의 권리는 이용자 또는 원래의 권리자에게 있습니다. 사진은 기기 안에서 처리하며, 이용자가 시트를 공유하거나 문의에 첨부하는 등 직접 보낼 때만 <nuxt-link to="/cosunnae/privacy" class="text-pink-700 dark:text-pink-300 hover:underline">개인정보처리방침</nuxt-link>에 따라 서버로 전송됩니다.</li>
+            <li>이용자가 고른 사진과 만든 스티커의 권리는 이용자 또는 원래의 권리자에게 있습니다. 사진은 기기 안에서 처리하며, 이용자가 시트를 공유하거나 실물 스티커를 주문하거나 문의에 첨부하는 등 직접 보낼 때만 <nuxt-link to="/cosunnae/privacy" class="text-pink-700 dark:text-pink-300 hover:underline">개인정보처리방침</nuxt-link>에 따라 서버로 전송됩니다.</li>
             <li>이용자는 사진을 쓸 정당한 권한이 있어야 합니다. 다른 사람이 찍은 사진이나 다른 사람(연예인 등 유명인 포함)이 나온 사진으로 스티커를 만들 때는 저작권과 초상권을 침해하지 않도록 개인적인 용도로만 사용해 주세요.</li>
             <li>스티커를 판매하는 등 상업적으로 이용하거나 공개적으로 배포해서 생기는 권리 침해의 책임은 이용자에게 있습니다.</li>
           </ul>

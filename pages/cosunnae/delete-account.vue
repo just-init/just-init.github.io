@@ -3,7 +3,7 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">계정 및 데이터 삭제 요청</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 9일</p>
 
       <div class="text-gray-700 dark:text-gray-300 leading-relaxed space-y-6">
         <p>Cosunnae(이전 이름 누끼콕) 계정은 앱에서 바로 삭제할 수 있어요. 앱을 쓸 수 없다면 이메일로 요청해 주세요.</p>
@@ -39,6 +39,7 @@
           <ul class="list-disc pl-5 space-y-1 text-sm">
             <li>회원 기록 (계정 식별자, 로그인 방식, 기기 종류, 가입·최근 로그인·삭제 일시): 1년, 탈퇴 전 이용 내역과 문의에 관한 분쟁 대응</li>
             <li>문의 내용과 첨부 사진·동영상: 3년, 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 소비자 불만·분쟁 처리 기록</li>
+            <li>실물 스티커 주문·결제 기록(받는 분 정보 포함): 5년, 주문 관련 불만·분쟁 처리 기록: 3년, 같은 법에 따른 보관</li>
           </ul>
         </div>
 
@@ -55,7 +56,8 @@
             <li><strong>월간 구독은 계정을 삭제하거나 앱을 지워도 자동으로 해지되지 않습니다.</strong> 더 결제되지 않게 하려면 Google Play 또는 App Store의 구독 설정에서 해지해 주세요.</li>
             <li>월간 구독과 워터마크 평생 해제는 Google Play 또는 App Store 구매 기록에 남아 있어, 같은 스토어 계정으로 다시 복원할 수 있습니다.</li>
             <li>스토어 결제 내역은 Google·Apple이 따로 관리하며, 운영자가 지울 수 없습니다.</li>
-            <li>공유하거나 문의에 첨부하지 않은 사진과 작업 중인 내용은 기기 안에만 저장됩니다. 앱을 삭제하면 함께 지워지며, 앨범에 저장한 스티커는 사진 앱에서 직접 지워 주세요.</li>
+            <li>진행 중인 실물 스티커 주문이 있으면 배송이 끝난 뒤 계정을 삭제해 주세요. 계정을 삭제하면 앱에서 주문 내역을 볼 수 없습니다.</li>
+            <li>공유·주문하거나 문의에 첨부하지 않은 사진과 작업 중인 내용은 기기 안에만 저장됩니다. 앱을 삭제하면 함께 지워지며, 앨범에 저장한 스티커는 사진 앱에서 직접 지워 주세요.</li>
           </ul>
         </div>
 
