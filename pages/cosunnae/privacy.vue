@@ -234,7 +234,7 @@
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4">나이스정보통신㈜ (나이스페이)</td>
                   <td class="py-2 pr-4">결제와 취소·환불</td>
-                  <td class="py-2">받는 분의 이름·휴대폰 번호, 주문번호, 상품명, 금액</td>
+                  <td class="py-2">받는 분의 이름·휴대폰 번호, 주문번호, 상품명, 금액, 이용자 구분값(계정 ID 등을 알아볼 수 없게 변환한 값)</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4">GS네트웍스 (GS Postbox), CJ대한통운㈜</td>
