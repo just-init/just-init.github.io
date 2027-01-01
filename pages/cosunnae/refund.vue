@@ -84,12 +84,12 @@
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">10. 판매자 정보</h2>
           <ul class="list-none space-y-1">
             <li>상호: 꼬순내스티커</li>
-            <li>대표자: ○○○</li>
-            <li>사업자등록번호: ○○○-○○-○○○○○</li>
-            <li>통신판매업 신고번호: ○○○○-○○○○-○○○○호</li>
-            <li>사업장 주소: ○○○</li>
-            <li>전화번호: ○○○-○○○○-○○○○</li>
-            <li>이메일: ○○○</li>
+            <li>대표자: 최정심</li>
+            <li>사업자등록번호: 476-23-02413</li>
+            <li>통신판매업 신고번호: 제2026-충북제천-0275호</li>
+            <li>사업장 주소: 충청북도 제천시 의병대로 61길 47</li>
+            <li>전화번호: 010-6822-9802</li>
+            <li>이메일: cosunnae.studio@gmail.com</li>
           </ul>
         </section>
 
