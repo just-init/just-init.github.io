@@ -213,7 +213,7 @@
     <!-- CTA Bottom -->
     <section class="nk-cta reveal">
       <h2 class="nk-cta__title">오늘 밤, 포토네임스티커 완성</h2>
-      <p class="nk-cta__sub">무료로 받아서 만들고, <strong>단돈 1,100원</strong>이면 워터마크 없이 평생 저장해요.</p>
+      <p class="nk-cta__sub">무료로 받아서 만들고, <strong>스티커는 워터마크 없이</strong> 저장해요.</p>
       <div class="nk-cta__btn">
         <a :href="appStoreUrl" class="nk-btn nk-btn--primary" target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="appleIcon"/></svg>
@@ -271,7 +271,7 @@ export default {
         },
         {
           q: '얼마인가요?',
-          a: '받아서 만드는 건 무료예요. 워터마크 없이 저장하려면 한 번 1,100원으로 평생 해제하거나, 광고를 보고 한 번씩 해제할 수 있어요.',
+          a: '받아서 만들고 스티커를 저장하는 건 무료예요. 스티커 시트는 워터마크를 넣어 무료로 내보낼 수 있고, 워터마크를 빼는 유료 상품은 앱에서 가격을 확인할 수 있어요.',
         },
         {
           q: '아이 사진이 서버에 올라가나요?',

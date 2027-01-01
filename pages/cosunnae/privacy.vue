@@ -3,7 +3,7 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">개인정보처리방침</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 9일</p>
 
       <div class="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 leading-relaxed space-y-8">
 
@@ -75,8 +75,8 @@
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">유료 상품 구매</td>
-                  <td class="py-2 pr-4">상품 ID, 구매 일시, 구매 토큰 등 구매 확인 정보</td>
-                  <td class="py-2">구매 확인 및 워터마크 해제·저장권 제공, 구매 복원 (구매 상태는 기기에만 저장하며 계정과 연결하지 않음)</td>
+                  <td class="py-2 pr-4">상품 ID, 구매 일시, 구매 토큰, 구독 상태와 만료일 등 구매 확인 정보</td>
+                  <td class="py-2">구매·구독 상태 확인과 워터마크 해제 제공, 구매 복원 (기기에만 저장하며 계정과 연결하지 않음. Android는 구독 상태를 확인할 때 구매 토큰을 운영자의 서버로 보내 Google에 조회하며, 서버에는 저장하지 않음)</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">문의</td>
@@ -91,7 +91,7 @@
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">광고</td>
                   <td class="py-2 pr-4">광고 식별자(Android 광고 ID / iOS IDFA, 허용한 경우), 기기·앱 정보, IP 주소</td>
-                  <td class="py-2">보상형 광고 제공(광고 시청 시 워터마크 1회 해제), 광고 성과 측정, 부정 사용 방지</td>
+                  <td class="py-2">보상형 광고 제공(광고 시청 시 스티커 시트 워터마크 1회 해제), 광고 성과 측정, 부정 사용 방지</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">이용 통계</td>
@@ -116,7 +116,7 @@
             <li>로그인 계정(이메일, 이름): 계정 삭제 시 즉시 삭제합니다.</li>
             <li>회원 기록(계정 식별자, 로그인 방식, 기기 종류, 가입·최근 로그인·삭제 일시): 계정 삭제 후 다른 정보와 분리해 1년간 보관한 뒤 파기합니다. 탈퇴 전 이용 내역과 문의에 관한 분쟁에 대응하기 위해서입니다.</li>
             <li>문의 내용과 첨부 파일: 문의 처리 후 3년 (「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 소비자 불만·분쟁 처리 기록)</li>
-            <li>구매 기록: Google Play·App Store가 각 사의 정책에 따라 보관합니다. 운영자는 구매 기록을 따로 보관하지 않으며, 구매 상태는 이용자의 기기에만 저장됩니다.</li>
+            <li>구매 기록: Google Play·App Store가 각 사의 정책에 따라 보관합니다. 운영자는 구매 기록을 따로 보관하지 않으며, 구매·구독 상태와 Android 구매 토큰은 이용자의 기기에만 저장됩니다. 구독 상태를 확인하려고 서버로 보낸 구매 토큰은 조회에만 쓰고 저장하지 않습니다.</li>
             <li>공유한 시트와 사진, 공유 기록(보낸 사람·받는 사람의 이메일 주소 포함): 공유가 끝날 때까지. 끝나면 지체 없이 삭제합니다.</li>
             <li>초대장 메일 발송 기록: 발송 업체(Resend)의 기준에 따라 30일</li>
             <li>이용 통계: 수집일로부터 최대 14개월</li>
@@ -159,8 +159,8 @@
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4">Cloudflare, Inc. (미국)</td>
-                  <td class="py-2 pr-4">문의 첨부 파일과 공유한 시트의 저장 및 전송</td>
-                  <td class="py-2">문의 첨부 사진·동영상, 공유한 시트와 거기에 쓴 사진·편집 내용·얼굴 위치</td>
+                  <td class="py-2 pr-4">문의 첨부 파일과 공유한 시트의 저장 및 전송, Android 구독 상태 조회</td>
+                  <td class="py-2">문의 첨부 사진·동영상, 공유한 시트와 거기에 쓴 사진·편집 내용·얼굴 위치, Android 구매 토큰(저장하지 않음)</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4">Plus Five Five, Inc. (Resend, 미국, privacy@resend.com)</td>
