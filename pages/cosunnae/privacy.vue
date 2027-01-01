@@ -3,8 +3,8 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">개인정보처리방침</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-3">시행일: 2027년 1월 9일</p>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">월간 구독과 실물 스티커 주문에 관한 내용을 더했습니다. 시행일 전까지는 2027년 1월 1일 시행 방침을 적용합니다.</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-3">시행일: 2027년 1월 1일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">월간 구독과 실물 스티커 주문에 관한 내용을 더했습니다.</p>
 
       <div class="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 leading-relaxed space-y-8">
 
@@ -38,9 +38,11 @@
           <ul class="list-disc pl-5 mt-2 space-y-1">
             <li><strong>서버로 보내는 것</strong>: 받는 분의 이름·휴대폰 번호·주소·배송 메모, 인쇄할 시트의 그림(PDF)과 주문 내역에 보여 줄 작은 그림, 시트에 쓴 원본 사진, 주문한 상품과 수량·금액. 원본 사진은 편집하기 전 사진 전체라 잘라 낸 배경과 함께 찍힌 사람도 들어 있으며, 배경 제거를 다시 하거나 색을 보정해 제작하는 데만 씁니다. 촬영 위치 등 사진 파일에 적힌 정보(EXIF)는 빼고 보냅니다. 얼굴 위치 정보는 보내지 않습니다.</li>
             <li><strong>결제</strong>: 카드 번호 등 결제 수단 정보는 결제 대행사(나이스정보통신㈜, 서비스명 나이스페이)의 결제창에 직접 입력하며, 운영자와 판매자는 받지 않습니다. 결제 수단 이름, 금액, 승인 시각, 거래 번호 같은 결제 결과만 받습니다.</li>
+            <li><strong>홍보 사용 (선택)</strong>: 따로 동의한 주문만 스티커 시트와 시트에 쓴 사진을 판매자와 운영자의 스토어·SNS·앱 소개 등 홍보물에 씁니다. 얼굴과 시트에 적은 이름이 공개될 수 있습니다. 동의하지 않아도 주문할 수 있고, 판매자에게 연락해 언제든 철회할 수 있습니다.</li>
             <li><strong>주문 취소</strong>: 취소할 때 고르거나 직접 적은 사유를 받습니다.</li>
             <li><strong>주소 찾기</strong>: 주소를 찾을 때 입력한 검색어는 카카오 우편번호 서비스로 전송됩니다.</li>
             <li><strong>문제 신고</strong>: 인쇄 불량·파손 등을 신고하면 신고 내용과 첨부한 사진을 받습니다.</li>
+            <li><strong>기기에 저장하는 것</strong>: 주문서에 적은 받는 분의 이름·휴대폰 번호·주소·배송 메모는 다음에 다시 채울 수 있게 기기에도 저장합니다. 이 저장본은 서버로 보내지 않으며, 주문서에서 내용을 지우거나 앱을 삭제하면 지워집니다. 계정을 삭제해도 기기에는 남으며, 기기 백업을 켜 두면 이용자 본인의 백업에 포함될 수 있습니다.</li>
             <li><strong>볼 수 있는 사람</strong>: 주문한 본인과 주문을 처리하는 담당자. 결제·배송·주소 찾기 등에 필요한 정보는 아래 4항의 업체에 전달됩니다.</li>
           </ul>
           <p class="mt-3">다른 사람이 나온 사진은 그 사람(만 14세 미만 아동은 법정대리인)의 동의를 받고 주문해 주세요. 받는 분이 다른 사람이면 그분에게도 정보가 쓰인다는 점을 알려 주세요.</p>
@@ -109,6 +111,11 @@
                   <td class="py-2">주문 접수와 결제 확인, 제작, 배송, 취소·환불</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
+                  <td class="py-2 pr-4 whitespace-nowrap">홍보 사용<br>(별도 선택 동의)</td>
+                  <td class="py-2 pr-4">주문한 스티커 시트, 시트에 쓴 사진, 시트에 적은 이름</td>
+                  <td class="py-2">판매자와 운영자의 스토어·SNS·앱 소개 등 홍보물 제작과 게시</td>
+                </tr>
+                <tr class="border-b border-gray-100 dark:border-gray-800">
                   <td class="py-2 pr-4 whitespace-nowrap">주문 문제 신고<br>(선택, 판매자가 수집)</td>
                   <td class="py-2 pr-4">신고 유형·내용, 첨부한 사진, 처리 결과</td>
                   <td class="py-2">재제작·환불 등 불만 처리</td>
@@ -147,6 +154,7 @@
             <li>결제하지 않은 실물 주문의 시트 그림(주문 내역용 작은 그림과 원본 사진 포함, 아래도 같음): 주문한 지 24시간이 지나면 삭제합니다.</li>
             <li>제작 전에 취소한 실물 주문의 시트 그림: 취소하면 지체 없이 삭제합니다.</li>
             <li>인쇄할 시트의 그림, 원본 사진, 문제 신고 사진: 배송 완료 또는 환불 후 30일. 처리 중인 신고가 있으면 끝날 때까지 보관합니다. (발송 후 7일이 지나면 배송 완료로 봅니다.)</li>
+            <li>홍보 사용에 동의한 스티커 시트와 사진: 동의를 철회할 때까지. 철회하면 지체 없이 게시물을 내리고 삭제합니다.</li>
             <li>실물 주문의 계약·청약 철회, 대금 결제와 상품 공급에 관한 기록(받는 분 정보 포함): 5년 (「전자상거래 등에서의 소비자보호에 관한 법률」)</li>
             <li>실물 주문 관련 소비자 불만·분쟁 처리 기록: 3년 (같은 법)</li>
             <li>이용 통계: 수집일로부터 최대 14개월</li>
@@ -229,7 +237,7 @@
                   <td class="py-2">받는 분의 이름·휴대폰 번호, 주문번호, 상품명, 금액</td>
                 </tr>
                 <tr class="border-b border-gray-100 dark:border-gray-800">
-                  <td class="py-2 pr-4">GS네트웍스 (GS Postbox)와 그 제휴 택배사</td>
+                  <td class="py-2 pr-4">GS네트웍스 (GS Postbox), CJ대한통운㈜</td>
                   <td class="py-2 pr-4">택배 접수와 배송</td>
                   <td class="py-2">받는 분의 이름·휴대폰 번호·주소·배송 메모</td>
                 </tr>

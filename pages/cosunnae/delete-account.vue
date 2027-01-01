@@ -3,7 +3,7 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">계정 및 데이터 삭제 요청</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 9일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">시행일: 2027년 1월 1일</p>
 
       <div class="text-gray-700 dark:text-gray-300 leading-relaxed space-y-6">
         <p>Cosunnae(이전 이름 누끼콕) 계정은 앱에서 바로 삭제할 수 있어요. 앱을 쓸 수 없다면 이메일로 요청해 주세요.</p>
