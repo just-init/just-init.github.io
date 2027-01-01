@@ -9,7 +9,7 @@
 
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">1. 적용 범위</h2>
-          <p>이 규정은 Cosunnae 앱에서 주문하는 실물 스티커(이하 '상품')를 판매하는 꼬순내스티커(이하 '판매자')의 교환·환불에 적용됩니다. 앱 안의 디지털 상품(워터마크 평생 해제, 저장권)은 <nuxt-link to="/cosunnae/terms" class="text-pink-700 dark:text-pink-300 hover:underline">이용약관</nuxt-link> 6항을 따릅니다. 이 규정에 없는 내용은 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관련 법령을 따릅니다.</p>
+          <p>이 규정은 Cosunnae 앱에서 주문하는 실물 스티커(이하 '상품')를 판매하는 꼬순내스티커(이하 '판매자')의 교환·환불에 적용됩니다. 앱 안의 디지털 상품(월간 구독, 워터마크 평생 해제)은 <nuxt-link to="/cosunnae/terms" class="text-pink-700 dark:text-pink-300 hover:underline">이용약관</nuxt-link> 6항을 따릅니다. 이 규정에 없는 내용은 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관련 법령을 따릅니다.</p>
         </section>
 
         <section>
