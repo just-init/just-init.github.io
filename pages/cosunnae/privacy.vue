@@ -3,8 +3,8 @@
     <div class="max-w-3xl mx-auto px-6 py-16">
       <nuxt-link to="/cosunnae" class="text-pink-700 dark:text-pink-300 text-sm hover:underline mb-8 block">← Cosunnae</nuxt-link>
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">개인정보처리방침</h1>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-3">시행일: 2027년 1월 1일</p>
-      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">월간 구독과 실물 스티커 주문에 관한 내용을 더했습니다.</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-3">시행일: 2027년 1월 9일</p>
+      <p class="text-gray-500 dark:text-gray-400 text-sm mb-10">월간 구독과 실물 스티커 주문에 관한 내용을 더했습니다. 시행일 전까지는 2027년 1월 1일 시행 방침을 적용합니다.</p>
 
       <div class="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 leading-relaxed space-y-8">
 
