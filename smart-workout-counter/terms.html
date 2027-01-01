@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내만트 이용약관</title>
+<meta name="theme-color" content="#0f1116">
+<link rel="icon" href="/app-icons/smart-workout-counter.png">
+<style>
+:root { color-scheme: dark; --bg: #0f1116; --surface: #1a1d26; --line: #262a36; --text: #f9f9fa; --text2: #c3c5c9; --text3: #9c9fa5; --lime: #c5ea52; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text2); font: 16px/1.75 Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+[lang=ja] { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif; }
+[lang=ko] { word-break: keep-all; }
+.doc, .pick div { max-width: 800px; margin: 0 auto; padding-inline: 20px; overflow-wrap: anywhere; }
+a { color: var(--lime); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 4px; }
+b, h1, h2, h3 { color: var(--text); }
+.pick { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--line); }
+.pick div { display: flex; gap: 4px; justify-content: flex-end; padding-block: 6px; }
+.pick a { padding: 8px 14px; min-height: 44px; border-radius: 22px; color: var(--text2); font-size: 15px; text-decoration: none; }
+.pick a[aria-current] { background: var(--text); color: var(--bg); font-weight: 700; }
+.top, footer { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; font-size: 14px; }
+.top { padding-top: 20px; }
+.top a, footer a { color: var(--text2); padding-block: 8px; text-decoration: none; }
+.top .brand { color: var(--text); font-size: 17px; font-weight: 800; margin-right: auto; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.25; letter-spacing: -.02em; margin: 36px 0 20px; }
+h2 { font-size: 23px; line-height: 1.35; margin: 56px 0 12px; }
+h3 { font-size: 17px; margin: 30px 0 8px; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 16px; padding-left: 20px; }
+li { margin-bottom: 8px; }
+.toc { background: var(--surface); border-radius: 16px; padding: 18px 22px; margin-top: 28px; }
+.toc ol { margin: 8px 0 0; padding-left: 22px; }
+.toc li { margin: 0; }
+.toc a { display: inline-block; padding-block: 5px; color: var(--text2); text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 15px; line-height: 1.6; }
+th, td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+th { color: var(--text3); font-size: 14px; font-weight: 600; }
+td:first-child { color: var(--text); }
+footer { margin-top: 64px; padding-block: 24px 48px; border-top: 1px solid var(--line); }
+footer p { flex-basis: 100%; margin: 8px 0 0; color: var(--text3); font-size: 13px; }
+@media (min-width: 640px) { .toc ol { columns: 2; } }
+@media (max-width: 639px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { background: var(--surface); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  td { border: 0; padding: 0; }
+  td + td { margin-top: 8px; }
+  td:first-child { font-weight: 700; }
+  td + td::before { content: attr(data-l); display: block; color: var(--text3); font-size: 13px; }
+}
+@media print { .pick { display: none; } }
+</style>
+</head>
+<body>
+<div class="pick"><div><a href="?lang=ko" data-lang="ko" lang="ko">한국어</a><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=ja" data-lang="ja" lang="ja">日本語</a></div></div>
+<main>
+<div class="doc" lang="ko" data-title="내만트 이용약관">
+<nav class="top"><a class="brand" href="./?lang=ko">내만트</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a></nav>
+<h1>내만트 이용약관</h1>
+<p>내만트(내가만든트레이너, 이하 "앱")를 만드는 딸깍공방(Just Init, 이하 "회사")과 앱을 쓰는 분(이하 "이용자") 사이의 약속입니다.</p>
+<ul><li>루틴과 일정 만들기, 음성 카운트, 운동법, 운동 기록하기는 무료입니다.</li><li>구독은 해지할 때까지 자동으로 갱신되고, 스토어에서 언제든 해지할 수 있습니다.</li><li>예전에 산 PRO의 광고 제거는 평생 유지됩니다.</li></ul>
+
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#ko-1">약관의 적용</a></li><li><a href="#ko-2">앱에서 할 수 있는 것</a></li><li><a href="#ko-3">만트의 코칭 구독</a></li><li><a href="#ko-4">예전에 산 PRO</a></li><li><a href="#ko-5">청약철회와 환불</a></li><li><a href="#ko-6">운동할 때 지킬 것</a></li><li><a href="#ko-7">내가 만든 루틴과 기록</a></li><li><a href="#ko-8">하면 안 되는 것</a></li><li><a href="#ko-9">앱의 권리</a></li><li><a href="#ko-10">앱이 바뀌거나 멈출 때</a></li><li><a href="#ko-11">책임</a></li><li><a href="#ko-12">App Store에서 받은 앱</a></li><li><a href="#ko-13">약관이 바뀔 때</a></li><li><a href="#ko-14">분쟁이 생겼을 때</a></li><li><a href="#ko-15">물어볼 곳</a></li></ol></nav>
+<h2 id="ko-1">1. 약관의 적용</h2>
+<p>가입하지 않아도 쓸 수 있는 앱입니다. 앱을 설치하고 쓰기 시작하면 이 약관이 적용됩니다. 앱을 지우면 언제든 그만 쓸 수 있지만, 구독은 따로 해지해야 합니다.</p>
+<p>개인정보를 어떻게 다루는지는 <a href="https://just-init.github.io/smart-workout-counter/privacy">개인정보처리방침</a>에서 알려드립니다.</p>
+<h2 id="ko-2">2. 앱에서 할 수 있는 것</h2>
+<ul><li>운동 루틴과 일정 만들기, 추천 루틴 가져오기</li><li>음성 카운트를 들으며 운동하기</li><li>운동 기록, 레벨, 능력치 보기</li><li>루틴을 링크나 QR 코드로 친구에게 보내기</li><li>만트의 코칭 받기 (구독)</li><li>로그인해서 루틴과 기록 백업하기 (구독)</li></ul>
+<p>무료로 쓰는 동안에는 광고가 나올 수 있습니다. 광고에 나온 상품의 거래는 이용자와 광고주 사이에서 이루어집니다.</p>
+<h2 id="ko-3">3. 만트의 코칭 구독</h2>
+<h3>구독하면 받는 것</h3>
+<ul><li><b>만트의 코칭:</b> 한 주 동안의 기록을 보고 다음 운동에서 바꿀 것을 알려드립니다.</li><li><b>백업:</b> Apple이나 Google 계정으로 로그인하면 루틴과 기록을 서버에 백업하고, 휴대폰을 바꿨을 때 불러올 수 있습니다. 로그인하지 않아도 나머지 구독 혜택은 그대로 쓸 수 있습니다.</li><li><b>광고 제거:</b> 구독하는 동안 광고가 나오지 않습니다.</li><li><b>구독 전용 만트 스타일:</b> 구독하는 동안 쓸 수 있습니다.</li></ul>
+<h3>코칭을 받으려면</h3>
+<p>코칭을 받으려면 운동 기록, 일정과 루틴, 설문 답변을 보내는 데 동의해야 합니다. 동의하지 않거나 코칭을 꺼도 구독은 해지되지 않으며, 나머지 구독 혜택은 그대로 쓸 수 있습니다.</p>
+<p>코칭은 한 주에 한 번 보내드리며, 보내는 요일은 정해져 있지 않습니다. 운동을 한 번만 한 주에는 바꿀 것 없이 응원만 보낼 수 있고, 운동하지 않은 주에는 보내지 않습니다. 오래 쉬면 안부를 한 번 전합니다.</p>
+<p>구독하지 않은 분에게도 무료로 맛보기 코칭을 보낼 수 있습니다. 누구에게 언제 보낼지는 회사가 정합니다.</p>
+<h3>기간과 가격</h3>
+<table><thead><tr><th scope="col">상품</th><th scope="col">기간</th><th scope="col">결제</th></tr></thead><tbody><tr><td data-l="상품">월 구독</td><td data-l="기간">1개월</td><td data-l="결제">1개월마다</td></tr><tr><td data-l="상품">1년 구독</td><td data-l="기간">1년</td><td data-l="결제">1년마다</td></tr></tbody></table>
+<p>가격은 앱의 구독 화면과 스토어의 결제 화면에 나옵니다. 나라와 스토어에 따라 다를 수 있습니다.</p>
+<h3>결제와 자동 갱신</h3>
+<ul><li>결제는 앱을 받은 스토어(Apple App Store 또는 Google Play)의 계정으로 합니다.</li><li>해지하지 않으면 기간이 끝날 때마다 같은 기간으로 갱신되고, 그때의 구독 가격이 결제됩니다.</li><li>갱신을 원하지 않으면 기간이 끝나기 24시간 전까지 해지해 주세요.</li><li>결제가 되지 않으면 스토어가 며칠 동안 다시 시도할 수 있으며, 그동안에는 구독을 그대로 쓸 수 있습니다. 끝내 결제되지 않으면 구독이 끝납니다.</li><li>월 구독과 1년 구독을 서로 바꾸면 다음 결제일부터 바뀝니다.</li></ul>
+<h3>가격이 오를 때</h3>
+<p>이미 구독 중인 분의 가격을 올릴 때는 오르기 전 30일 안에 바뀌는 날, 전과 후의 가격, 결제 방법을 알리고 동의를 받습니다. 해지하는 방법도 함께 알려드립니다. 동의하지 않으면 오른 가격으로 결제하지 않고, 이미 결제한 기간이 끝날 때 구독이 끝납니다.</p>
+<p>할인하는 동안 구독했더라도 할인이 끝나 가격이 오를 때는 똑같이 동의를 받습니다.</p>
+<h3>해지</h3>
+<p>앱 설정의 "내 이용권"이나 스토어의 구독 관리에서 언제든 해지할 수 있습니다. 해지해도 이미 결제한 기간이 끝날 때까지 쓸 수 있고, 그 뒤로는 결제되지 않습니다.</p>
+<p>앱을 지우거나, 코칭을 끄거나, "내 데이터 삭제"나 계정 삭제를 해도 구독은 해지되지 않습니다.</p>
+<p>구독이 끝나도 만든 루틴, 일정, 기록과 받은 코칭은 휴대폰에 그대로 남습니다. 새로 백업하지는 않으며, 전에 해 둔 백업은 구독이 끝난 날부터 1년 동안 불러올 수 있고 그 뒤에는 지웁니다.</p>
+<h3>휴대폰을 바꿨을 때</h3>
+<p>같은 스토어 계정으로 로그인하고 "구매 복원"을 누르면 구독을 이어 쓸 수 있습니다. App Store에서 산 것은 안드로이드에서, Google Play에서 산 것은 아이폰에서 쓸 수 없습니다. 백업한 루틴과 기록은 아이폰과 안드로이드 사이에서도 불러올 수 있습니다.</p>
+<h2 id="ko-4">4. 예전에 산 PRO</h2>
+<p>PRO는 예전 앱에서 한 번 결제하고 산 평생 이용권입니다. 구독과 상관없이 광고 제거가 평생 유지됩니다. 만트의 코칭과 구독 전용 만트 스타일은 들어 있지 않습니다.</p>
+<p>휴대폰을 바꿨다면 PRO를 살 때 쓴 스토어 계정으로 로그인하고 "구매 복원"을 눌러주세요.</p>
+<h2 id="ko-5">5. 청약철회와 환불</h2>
+<h3>결제를 취소할 수 있는 때</h3>
+<ul><li>결제한 날부터 7일 안에 청약철회(결제 취소)를 할 수 있습니다. 구독 혜택이 결제한 뒤에 시작되었다면 시작된 날부터 셉니다.</li><li>구독 혜택은 결제하면 바로 시작됩니다. 이미 제공이 시작된 부분은 관계 법령에 따라 청약철회가 제한될 수 있습니다. 아직 제공하지 않은 부분은 7일 안에 취소할 수 있습니다.</li><li>받은 것이 안내한 내용과 다르다면 받은 날부터 3개월 안에, 그 사실을 알았거나 알 수 있었던 날부터 30일 안에 취소할 수 있습니다.</li></ul>
+<h3>환불받는 방법</h3>
+<p>환불은 결제한 스토어에 신청해 주세요. 스토어의 환불 정책과 절차에 따라 처리됩니다.</p>
+<ul><li><b>App Store:</b> reportaproblem.apple.com</li><li><b>Google Play:</b> Google Play의 주문 내역</li></ul>
+<p>스토어에서 해결되지 않으면 아래 연락처로 알려주세요. 확인하고 법에 따라 받을 수 있는 환불을 받으시도록 돕겠습니다.</p>
+<h3>기간 중에 해지했을 때</h3>
+<p>해지하면 남은 기간의 요금을 돌려받는 대신, 이미 결제한 기간이 끝날 때까지 쓸 수 있습니다. 법에 따라 환불받을 수 있는 경우에는 그에 따릅니다.</p>
+<h3>미성년자의 결제</h3>
+<p>미성년자가 법정대리인의 동의 없이 결제했다면 본인이나 법정대리인이 결제를 취소할 수 있습니다. 법정대리인이 허락한 용돈으로 결제했거나, 성인인 것처럼 속인 경우 등 법에서 정한 때에는 취소하지 못할 수 있습니다.</p>
+<h2 id="ko-6">6. 운동할 때 지킬 것</h2>
+<p>내만트는 의료 서비스가 아닙니다. 루틴, 운동법, 만트의 코칭은 참고 자료이며 의사의 진단이나 치료를 대신하지 않습니다.</p>
+<ul><li>만트는 자세를 보지 못합니다. 내 몸에 맞는 운동과 횟수는 직접 정해야 합니다.</li><li>지병이 있거나, 임신 중이거나, 다쳤다가 회복하는 중이라면 운동하기 전에 의사와 상의하세요.</li><li>아프거나 어지러우면 바로 멈추세요.</li></ul>
+<p>코칭 글의 일부는 AI가 쓰고, 보내기 전에 사람이 확인합니다. 그래도 내 몸에 맞지 않는 제안이 있을 수 있습니다. 코칭을 적용할지는 이용자가 고릅니다.</p>
+<h2 id="ko-7">7. 내가 만든 루틴과 기록</h2>
+<p>이용자가 만든 루틴과 직접 지은 운동의 권리는 이용자에게 있습니다.</p>
+<p>루틴과 기록은 휴대폰에 저장합니다. 백업하지 않았다면 앱을 지우거나 휴대폰을 잃어버렸을 때 되살리지 못할 수 있습니다. 앱의 "백업 삭제"나 계정 삭제로 지운 백업은 되살릴 수 없습니다.</p>
+<p>친구에게 보내는 링크와 QR 코드에는 루틴의 이름과 구성이 들어 있어, 받은 사람은 누구나 볼 수 있습니다. 알리고 싶지 않은 내용은 넣지 마세요. 예전 앱에서 만든 공유 링크는 열리지 않을 수 있습니다.</p>
+<h2 id="ko-8">8. 하면 안 되는 것</h2>
+<ul><li>결제를 우회하거나 정상적이지 않은 방법으로 유료 기능을 쓰는 것</li><li>앱을 허락 없이 복제하거나 고쳐서 배포하는 것. 법에서 허용하는 경우는 제외합니다</li><li>서버에 지나친 부담을 주거나 운영을 방해하는 것</li><li>공유나 문의로 남을 비방하거나 법에 어긋나는 내용을 보내는 것</li><li>다른 사람의 저작권 같은 권리를 침해하는 것</li></ul>
+<p>이런 일이 확인되면 필요한 만큼 이용을 제한할 수 있습니다. 급한 경우가 아니면 먼저 까닭을 알리고 설명할 기회를 드립니다.</p>
+<h2 id="ko-9">9. 앱의 권리</h2>
+<p>앱의 디자인, 만트 캐릭터, 음성, 추천 루틴의 권리는 회사나 원래 권리자에게 있습니다. 이용자는 이 약관에 따라 자신의 기기에서 앱을 쓸 수 있으며, 이 권한을 다른 사람에게 넘길 수 없습니다. 오픈소스에는 각각의 라이선스가 적용됩니다.</p>
+<h2 id="ko-10">10. 앱이 바뀌거나 멈출 때</h2>
+<p>앱을 고치면서 기능이 바뀔 수 있습니다. 점검이나 장애로 잠시 멈출 수도 있습니다.</p>
+<p>구독 혜택을 이용자에게 불리하게 바꾸거나 앱을 끝낼 때는 30일 전부터 앱이나 이 페이지에서 알립니다. 회사 사정으로 구독 기간이 남아 있는데 구독 혜택을 끝내면, 쓰지 못한 기간의 요금을 돌려드립니다.</p>
+<h2 id="ko-11">11. 책임</h2>
+<p>회사는 고의나 과실로 이용자에게 손해를 입히면 관계 법령에 따라 책임을 집니다. 다음 경우에는 회사에 고의나 과실이 없는 한 책임지지 않습니다.</p>
+<ul><li>천재지변이나 통신 장애처럼 회사가 막을 수 없는 일로 앱을 쓰지 못한 경우</li><li>휴대폰의 고장이나 분실로 저장한 기록이 없어진 경우</li><li>위의 "운동할 때 지킬 것"을 지키지 않아 다친 경우</li></ul>
+<p>운동의 효과는 사람마다 다르며, 특정한 결과를 보장하지 않습니다.</p>
+<h2 id="ko-12">12. App Store에서 받은 앱</h2>
+<p>App Store에서 앱을 받은 분에게는 아래 내용도 적용됩니다.</p>
+<ul><li>이 약관은 이용자와 회사 사이의 약속이며, Apple과 맺는 것이 아닙니다. 앱과 그 내용은 회사가 책임집니다.</li><li>이용자는 자신이 가지고 있거나 관리하는 Apple 기기에서, Apple 미디어 서비스 약관의 이용 규칙에 따라 앱을 쓸 수 있습니다. 가족 공유 등 그 규칙이 허용하는 계정에서도 쓸 수 있습니다.</li><li>앱의 유지보수와 지원은 회사가 맡으며, Apple에는 그럴 의무가 없습니다.</li><li>앱이 보증한 내용과 다르면 Apple에 알릴 수 있고, Apple은 앱의 구매 가격을 환불할 수 있습니다. 법이 허용하는 범위에서 Apple은 그 밖의 보증 책임을 지지 않습니다.</li><li>앱 때문에 생긴 손해, 법령 위반, 소비자 보호와 개인정보, 지식재산권에 관한 이용자나 다른 사람의 요구는 Apple이 아니라 회사가 처리합니다.</li><li>이용자는 미국 정부가 수출을 금지하거나 테러 지원국으로 정한 나라에 있지 않고, 미국 정부의 거래 금지 또는 제한 명단에 올라 있지 않음을 확인합니다.</li><li>앱을 쓸 때 통신사 약관처럼 이용자에게 적용되는 다른 회사의 약관도 지켜야 합니다.</li><li>Apple과 그 자회사는 이 약관의 제3자 수익자이며, 이용자에게 이 약관을 지키라고 요구할 수 있습니다.</li></ul>
+<h2 id="ko-13">13. 약관이 바뀔 때</h2>
+<p>약관을 바꾸면 적용하기 7일 전부터 이 페이지에서 바뀌는 내용과 날짜를 알립니다. 이용자에게 불리한 내용은 30일 전부터 알립니다. 바뀐 약관에 동의하지 않으면 앱을 그만 쓰고 구독을 해지할 수 있습니다.</p>
+<h2 id="ko-14">14. 분쟁이 생겼을 때</h2>
+<p>이 약관에는 대한민국 법을 적용합니다. 다른 나라에 사는 분은 그 나라의 소비자 보호법이 보장하는 권리를 그대로 가집니다.</p>
+<p>문제가 생기면 먼저 아래 연락처로 알려주세요. 해결되지 않으면 한국소비자원이나 전자거래분쟁조정위원회에 조정을 신청할 수 있습니다. 소송은 법에서 정한 법원에서 하며, 소비자가 구매와 관련해 하는 소송은 소를 낼 때 소비자의 주소를 맡는 지방법원에서 합니다.</p>
+<h2 id="ko-15">15. 물어볼 곳</h2>
+<ul><li>상호: 저스트이닛(Just Init, 딸깍공방), 대표 최정심</li><li>사업자등록번호: 524-44-01023</li><li>통신판매업 신고번호: 2025-충북제천-0104</li><li>주소: 충청북도 제천시 의병대로61길 47(자작동)</li><li>이메일: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>전화: 010-6822-9802</li></ul>
+<p>앱 설정의 "문의하기"로도 보낼 수 있습니다. 답을 받으려면 연락처를 함께 적어주세요.</p>
+<p>시행일: 2027년 1월 7일</p>
+<footer><a href="./?lang=ko">내가만든트레이너</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a><a href="mailto:justinit.service@gmail.com">문의하기</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+<div class="doc" lang="en" data-title="MyMant Terms of Use">
+<nav class="top"><a class="brand" href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a></nav>
+<h1>MyMant Terms of Use</h1>
+<p>These terms are an agreement between Just Init (딸깍공방, "we"), the maker of MyMant (the "app"), and you, the person using the app.</p>
+<ul><li>Making routines and schedules, voice counting, exercise guides and logging workouts are free.</li><li>Subscriptions renew automatically until you cancel. You can cancel at any time in your app store.</li><li>If you bought the earlier PRO, your ads stay removed for life.</li></ul>
+
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#en-1">When these terms apply</a></li><li><a href="#en-2">What you can do in the app</a></li><li><a href="#en-3">Mant coaching subscription</a></li><li><a href="#en-4">The earlier PRO</a></li><li><a href="#en-5">Withdrawal and refunds</a></li><li><a href="#en-6">Working out safely</a></li><li><a href="#en-7">Routines and records you make</a></li><li><a href="#en-8">What you must not do</a></li><li><a href="#en-9">Rights in the app</a></li><li><a href="#en-10">If the app changes or stops</a></li><li><a href="#en-11">Responsibility</a></li><li><a href="#en-12">If you got the app from the App Store</a></li><li><a href="#en-13">Changes to these terms</a></li><li><a href="#en-14">Disputes</a></li><li><a href="#en-15">Contact</a></li></ol></nav>
+<h2 id="en-1">1. When these terms apply</h2>
+<p>You can use the app without signing up. These terms apply once you install the app and start using it. You can stop at any time by deleting the app, but you need to cancel a subscription separately.</p>
+<p>Our <a href="https://just-init.github.io/smart-workout-counter/privacy">Privacy Policy</a> explains how we handle personal information.</p>
+<h2 id="en-2">2. What you can do in the app</h2>
+<ul><li>Make workout routines and schedules, and add recommended routines</li><li>Work out while listening to the voice count</li><li>See your workout records, level and stats</li><li>Send a routine to a friend with a link or QR code</li><li>Get coaching from Mant (subscription)</li><li>Sign in to back up your routines and records (subscription)</li></ul>
+<p>You may see ads while you use the app for free. Any purchase of an advertised product is between you and the advertiser.</p>
+<h2 id="en-3">3. Mant coaching subscription</h2>
+<h3>What you get</h3>
+<ul><li><b>Coaching from Mant:</b> We look at your records from the week and tell you what to change in your next workout.</li><li><b>Backup:</b> Sign in with an Apple or Google account to back up your routines and records on our server and restore them when you change phones. You can use the other benefits without signing in.</li><li><b>No ads:</b> You won't see ads while you subscribe.</li><li><b>Mant styles for subscribers:</b> You can use them while you subscribe.</li></ul>
+<h3>Before you can get coaching</h3>
+<p>To get coaching, you need to agree to send your workout records, your schedule and routines, and your survey answers. If you don't agree, or you turn coaching off, your subscription is not canceled and you can still use the other benefits.</p>
+<p>We send coaching once a week, but not on a fixed day. In a week with only one workout, we may send encouragement with nothing to change. We don't send coaching for a week with no workouts. If you take a long break, we check in once.</p>
+<p>We may also send free trial coaching to people who don't subscribe. We decide who gets it and when.</p>
+<h3>Length and price</h3>
+<table><thead><tr><th scope="col">Plan</th><th scope="col">Length</th><th scope="col">Payment</th></tr></thead><tbody><tr><td data-l="Plan">Monthly</td><td data-l="Length">1 month</td><td data-l="Payment">Every month</td></tr><tr><td data-l="Plan">Yearly</td><td data-l="Length">1 year</td><td data-l="Payment">Every year</td></tr></tbody></table>
+<p>The price is shown on the subscription screen in the app and on your app store's payment screen. It may differ by country and app store.</p>
+<h3>Payment and automatic renewal</h3>
+<ul><li>You pay through your account with the app store you got the app from (Apple App Store or Google Play).</li><li>Unless you cancel, your subscription renews for the same length each time it ends, and you are charged your subscription price at that time.</li><li>If you don't want it to renew, cancel at least 24 hours before the current period ends.</li><li>If a payment fails, the app store may try again for some days. You can keep using your subscription during that time. If the payment still doesn't go through, your subscription ends.</li><li>If you switch between the monthly and yearly plans, the change takes effect on your next payment date.</li></ul>
+<h3>If the price goes up</h3>
+<p>If we raise the price for people who already subscribe, we tell you within the 30 days before the increase and ask for your consent. We tell you the date, the price before and after, and how you will be charged, along with how to cancel. If you don't agree, you are not charged the higher price, and your subscription ends when the period you have paid for ends.</p>
+<p>The same applies if you subscribed during a sale and the price goes up when the sale ends.</p>
+<h3>Canceling</h3>
+<p>You can cancel at any time from "My pass" in the app's Settings or in your app store's subscription settings. After you cancel, you can use your subscription until the period you have paid for ends, and you are not charged again.</p>
+<p>Deleting the app, turning off coaching, using "Delete my data" or deleting your account does not cancel your subscription.</p>
+<p>When your subscription ends, you keep your routines, schedule, records and the coaching you received on your phone. We stop making new backups. You can restore your earlier backup for one year after the subscription ends, and then we delete it.</p>
+<h3>Changing phones</h3>
+<p>Sign in with the same app store account and tap "Restore purchases" to keep using your subscription. Purchases from the App Store can't be used on Android, and purchases from Google Play can't be used on iPhone. You can restore backed-up routines and records on either iPhone or Android.</p>
+<h2 id="en-4">4. The earlier PRO</h2>
+<p>PRO is a lifetime pass sold as a one-time purchase in earlier versions of the app. It removes ads for life, whether or not you subscribe. It does not include coaching from Mant or the Mant styles for subscribers.</p>
+<p>If you changed phones, sign in with the app store account you used to buy PRO and tap "Restore purchases".</p>
+<h2 id="en-5">5. Withdrawal and refunds</h2>
+<h3>When you can cancel a payment</h3>
+<ul><li>You can withdraw from a purchase within 7 days of paying. If your subscription benefits started after you paid, the 7 days start when the benefits started.</li><li>Subscription benefits start as soon as you pay. Withdrawal may be limited by law for the part already provided. You can withdraw within 7 days for the part not yet provided.</li><li>If what you received differs from what we described, you can cancel within 3 months of receiving it, and within 30 days of when you learned or could have learned of the difference.</li></ul>
+<h3>How to get a refund</h3>
+<p>Please ask the app store where you paid. Refunds follow that store's policy and process.</p>
+<ul><li><b>App Store:</b> reportaproblem.apple.com</li><li><b>Google Play:</b> your order history in Google Play</li></ul>
+<p>If the store doesn't resolve it, contact us at the address below. We will check and help you get any refund you are entitled to by law.</p>
+<h3>If you cancel partway through</h3>
+<p>When you cancel, you can use the subscription until the period you have paid for ends, instead of getting money back for the remaining time. Where the law gives you a right to a refund, that applies.</p>
+<h3>Purchases by minors</h3>
+<p>If a minor paid without the consent of a parent or legal guardian, the minor or the guardian can cancel the payment. It may not be possible to cancel in cases set by law, such as when the minor paid with an allowance the guardian permitted them to spend, or deceived us into believing they were an adult.</p>
+<h2 id="en-6">6. Working out safely</h2>
+<p>MyMant is not a medical service. Routines, exercise guides and coaching from Mant are for reference and do not replace a doctor's diagnosis or treatment.</p>
+<ul><li>Mant can't see your form. You need to choose the exercises and reps that suit your body.</li><li>If you have a medical condition, are pregnant or are recovering from an injury, talk to a doctor before you work out.</li><li>Stop right away if you feel pain or dizziness.</li></ul>
+<p>AI writes part of the coaching, and a person checks it before it is sent. Even so, some suggestions may not suit your body. You choose whether to apply the coaching.</p>
+<h2 id="en-7">7. Routines and records you make</h2>
+<p>You own the routines you make and the exercises you create.</p>
+<p>Routines and records are stored on your phone. If you haven't backed them up, you may not be able to get them back after you delete the app or lose your phone. A backup you delete, or that is deleted with your account, can't be recovered.</p>
+<p>The link or QR code you send to a friend contains the routine's name and contents, so anyone who receives it can see them. Please don't include anything you want to keep private. Links shared from earlier versions of the app may not open.</p>
+<h2 id="en-8">8. What you must not do</h2>
+<ul><li>Get around payment, or use paid features in an improper way</li><li>Copy, modify or distribute the app without permission, except where the law allows it</li><li>Put an excessive load on our servers or interfere with how the app runs</li><li>Use sharing or messages to us to defame others or send anything unlawful</li><li>Infringe other people's rights, such as copyright</li></ul>
+<p>If we find that this has happened, we may limit your use as far as needed. Unless it is urgent, we tell you why first and give you a chance to explain.</p>
+<h2 id="en-9">9. Rights in the app</h2>
+<p>The app's design, the Mant character, the voices and the recommended routines belong to us or to their original owners. You may use the app on your own devices under these terms, and you may not transfer this permission to anyone else. Open source software is covered by its own licenses.</p>
+<h2 id="en-10">10. If the app changes or stops</h2>
+<p>Features may change as we improve the app. The app may also stop for a while because of maintenance or an outage.</p>
+<p>If we change subscription benefits in a way that is unfavorable to you, or close the app, we tell you in the app or on this page at least 30 days before. If we end subscription benefits for our own reasons while you still have time left, we refund the part you couldn't use.</p>
+<h2 id="en-11">11. Responsibility</h2>
+<p>If we cause you harm intentionally or through negligence, we are responsible under the law. We are not responsible in the cases below unless we acted intentionally or negligently.</p>
+<ul><li>You couldn't use the app because of something we can't prevent, such as a natural disaster or a network outage</li><li>Records stored on your phone were lost because the phone broke or was lost</li><li>You were hurt because you didn't follow "Working out safely" above</li></ul>
+<p>Results differ from person to person, and we don't promise any particular result.</p>
+<h2 id="en-12">12. If you got the app from the App Store</h2>
+<p>The following also applies if you got the app from the App Store.</p>
+<ul><li>These terms are between you and us, not with Apple. We are responsible for the app and its content.</li><li>You may use the app on Apple devices that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions. Other accounts may also use it where those rules allow, such as through Family Sharing.</li><li>We are responsible for maintenance and support. Apple has no obligation to provide them.</li><li>If the app does not meet a warranty that applies to it, you can tell Apple, and Apple may refund the purchase price of the app. To the extent the law allows, Apple has no other warranty obligation.</li><li>We, not Apple, handle claims from you or others about harm caused by the app, failure to meet legal requirements, consumer protection and privacy, and intellectual property.</li><li>You confirm that you are not in a country under a U.S. government embargo or designated by the U.S. government as supporting terrorism, and that you are not on any U.S. government list of prohibited or restricted parties.</li><li>You must also follow other companies' terms that apply to you when you use the app, such as your mobile carrier's.</li><li>Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you.</li></ul>
+<h2 id="en-13">13. Changes to these terms</h2>
+<p>If we change these terms, we post what changes and when on this page at least 7 days before the change applies. For changes that are unfavorable to you, we post them at least 30 days before. If you don't agree to the new terms, you can stop using the app and cancel your subscription.</p>
+<h2 id="en-14">14. Disputes</h2>
+<p>These terms are governed by the laws of the Republic of Korea. If you live in another country, you keep the rights that country's consumer protection laws give you.</p>
+<p>If you have a problem, please contact us first at the address below. If we can't resolve it, in South Korea you can ask the Korea Consumer Agency or the Electronic Commerce Mediation Committee for mediation. Lawsuits are heard by the court set by law. A lawsuit brought by a consumer about a purchase is heard by the district court for the consumer's address at the time of filing.</p>
+<h2 id="en-15">15. Contact</h2>
+<ul><li>Business: Just Init (저스트이닛, 딸깍공방), Representative 최정심 (Jeongsim Choi)</li><li>Business Registration No.: 524-44-01023 (South Korea)</li><li>Mail-order Business Report No.: 2025-충북제천-0104</li><li>Address: 47, Uibyeong-daero 61-gil, Jecheon-si, Chungcheongbuk-do, South Korea</li><li>Email: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>Phone: +82-10-6822-9802</li></ul>
+<p>You can also write to us from "Contact us" in the app's Settings. If you would like a reply, please include your contact details.</p>
+<p>Effective date: January 7, 2027</p>
+<footer><a href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a><a href="mailto:justinit.service@gmail.com">Contact</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+<div class="doc" lang="ja" data-title="マイマンティ 利用規約">
+<nav class="top"><a class="brand" href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a></nav>
+<h1>マイマンティ 利用規約</h1>
+<p>マイマンティ（以下「アプリ」）を作るJust Init（딸깍공방、以下「当社」）と、アプリを使う方（以下「利用者」）との約束です。</p>
+<ul><li>ルーティンと予定の作成、音声カウント、運動のやり方、運動の記録は無料です。</li><li>サブスクは解約するまで自動で更新されます。ストアでいつでも解約できます。</li><li>以前購入したPROの広告非表示は、ずっと続きます。</li></ul>
+
+<nav class="toc" aria-label="目次"><b>目次</b><ol><li><a href="#ja-1">規約の適用</a></li><li><a href="#ja-2">アプリでできること</a></li><li><a href="#ja-3">マンティのコーチングのサブスク</a></li><li><a href="#ja-4">以前のPRO</a></li><li><a href="#ja-5">申し込みの撤回と返金</a></li><li><a href="#ja-6">運動するときに守ること</a></li><li><a href="#ja-7">自分で作ったルーティンと記録</a></li><li><a href="#ja-8">してはいけないこと</a></li><li><a href="#ja-9">アプリの権利</a></li><li><a href="#ja-10">アプリが変わるとき、止まるとき</a></li><li><a href="#ja-11">責任</a></li><li><a href="#ja-12">App Storeから入手したアプリ</a></li><li><a href="#ja-13">規約を変更するとき</a></li><li><a href="#ja-14">争いが起きたとき</a></li><li><a href="#ja-15">お問い合わせ先</a></li></ol></nav>
+<h2 id="ja-1">1. 規約の適用</h2>
+<p>会員登録をしなくても使えるアプリです。アプリをインストールして使い始めると、この規約が適用されます。アプリを削除すればいつでも利用をやめられますが、サブスクは別に解約する必要があります。</p>
+<p>個人情報の取り扱いは<a href="https://just-init.github.io/smart-workout-counter/privacy">プライバシーポリシー</a>でお知らせします。</p>
+<h2 id="ja-2">2. アプリでできること</h2>
+<ul><li>運動のルーティンと予定を作る、おすすめのルーティンを追加する</li><li>音声カウントを聞きながら運動する</li><li>運動記録、レベル、能力値を見る</li><li>ルーティンをリンクやQRコードで友だちに送る</li><li>マンティのコーチングを受ける（サブスク）</li><li>ログインしてルーティンと記録をバックアップする（サブスク）</li></ul>
+<p>無料で使っている間は、広告が表示されることがあります。広告で紹介された商品の取引は、利用者と広告主の間で行われます。</p>
+<h2 id="ja-3">3. マンティのコーチングのサブスク</h2>
+<h3>サブスクの内容</h3>
+<ul><li><b>マンティのコーチング：</b> 1週間の記録を見て、次の運動で変えることをお伝えします。</li><li><b>バックアップ：</b> AppleまたはGoogleのアカウントでログインすると、ルーティンと記録をサーバーにバックアップし、スマートフォンを替えたときに復元できます。ログインしなくても、ほかの特典はそのまま使えます。</li><li><b>広告なし：</b> サブスクの利用中は広告が表示されません。</li><li><b>専用のマンティスタイル：</b> サブスクの利用中に使えます。</li></ul>
+<h3>コーチングを受けるには</h3>
+<p>コーチングを受けるには、運動記録、予定とルーティン、アンケートの回答を送ることに同意する必要があります。同意しない場合やコーチングをオフにした場合も、サブスクは解約されず、ほかの特典はそのまま使えます。</p>
+<p>コーチングは週に1回お届けします。届く曜日は決まっていません。運動が1回だけの週は、変えることなしで応援だけをお届けすることがあり、運動しなかった週はお届けしません。長く休んだときは、一度だけご様子をうかがいます。</p>
+<p>サブスクに登録していない方にも、お試しのコーチングを無料でお届けすることがあります。だれにいつお届けするかは当社が決めます。</p>
+<h3>期間と価格</h3>
+<table><thead><tr><th scope="col">プラン</th><th scope="col">期間</th><th scope="col">お支払い</th></tr></thead><tbody><tr><td data-l="プラン">月額プラン</td><td data-l="期間">1か月</td><td data-l="お支払い">1か月ごと</td></tr><tr><td data-l="プラン">年額プラン</td><td data-l="期間">1年</td><td data-l="お支払い">1年ごと</td></tr></tbody></table>
+<p>価格は、アプリのサブスク画面とストアのお支払い画面に表示されます。国やストアによって異なることがあります。</p>
+<h3>お支払いと自動更新</h3>
+<ul><li>お支払いは、アプリを入手したストア（Apple App StoreまたはGoogle Play）のアカウントで行います。</li><li>解約しない限り、期間が終わるたびに同じ期間で更新され、その時点のサブスク価格が請求されます。</li><li>更新を希望しない場合は、期間が終わる24時間前までに解約してください。</li><li>お支払いができなかった場合、ストアが数日間、再度請求を試みることがあります。その間もサブスクは使えます。最後までお支払いができなければ、サブスクは終了します。</li><li>月額プランと年額プランを切り替えると、次のお支払い日から変わります。</li></ul>
+<h3>価格が上がるとき</h3>
+<p>すでに登録中の方の価格を上げるときは、値上げ前の30日以内に、変わる日、変更前と変更後の価格、お支払い方法をお知らせし、同意をいただきます。解約の方法もあわせてお知らせします。同意しない場合、値上げ後の価格は請求されず、お支払い済みの期間が終わるとサブスクは終了します。</p>
+<p>割引期間中に登録し、割引が終わって価格が上がるときも、同じように同意をいただきます。</p>
+<h3>解約</h3>
+<p>アプリの設定の「利用プラン」、またはストアのサブスクリプション管理から、いつでも解約できます。解約しても、お支払い済みの期間が終わるまで使え、その後は請求されません。</p>
+<p>アプリの削除、コーチングのオフ、「データを削除」、アカウントの削除では、サブスクは解約されません。</p>
+<p>サブスクが終わっても、作ったルーティン、予定、記録と、受け取ったコーチングはスマートフォンにそのまま残ります。新しくバックアップはしませんが、以前のバックアップはサブスクが終わった日から1年間復元できます。その後は削除します。</p>
+<h3>スマートフォンを替えたとき</h3>
+<p>同じストアのアカウントでログインし、「購入を復元」を押すと、サブスクを続けて使えます。App Storeで購入したものはAndroidでは使えず、Google Playで購入したものはiPhoneでは使えません。バックアップしたルーティンと記録は、iPhoneとAndroidの間でも復元できます。</p>
+<h2 id="ja-4">4. 以前のPRO</h2>
+<p>PROは、以前のアプリで一度のお支払いで購入できた永久の利用プランです。サブスクに関係なく、広告非表示がずっと続きます。マンティのコーチングと、サブスク専用のマンティスタイルは含まれません。</p>
+<p>スマートフォンを替えたときは、PROを購入したストアのアカウントでログインし、「購入を復元」を押してください。</p>
+<h2 id="ja-5">5. 申し込みの撤回と返金</h2>
+<h3>お支払いを取り消せるとき</h3>
+<ul><li>お支払いの日から7日以内であれば、申し込みを撤回（お支払いの取り消し）できます。サブスクの特典がお支払いの後に始まった場合は、始まった日から数えます。</li><li>サブスクの特典は、お支払いのあとすぐに始まります。すでに提供が始まった部分は、法令により撤回が制限されることがあります。まだ提供していない部分は、7日以内であれば取り消せます。</li><li>受け取ったものがご案内した内容と違う場合は、受け取った日から3か月以内、かつその事実を知った日または知ることができた日から30日以内に取り消せます。</li></ul>
+<h3>返金を受けるには</h3>
+<p>お支払いをしたストアに申請してください。ストアの返金ポリシーと手続きに従って処理されます。</p>
+<ul><li><b>App Store：</b> reportaproblem.apple.com</li><li><b>Google Play：</b> Google Playの注文履歴</li></ul>
+<p>ストアで解決しない場合は、下の連絡先にお知らせください。確認し、法律で認められた返金を受けられるようお手伝いします。</p>
+<h3>期間の途中で解約したとき</h3>
+<p>解約すると、残りの期間の料金が返金される代わりに、お支払い済みの期間が終わるまで使えます。法律により返金を受けられる場合は、それに従います。</p>
+<h3>未成年者のお支払い</h3>
+<p>未成年者が法定代理人の同意なしにお支払いをした場合、本人または法定代理人が取り消せます。法定代理人が使うことを許したお金で支払った場合や、成人であるかのように偽った場合など、法律で定められたときは取り消せないことがあります。</p>
+<h2 id="ja-6">6. 運動するときに守ること</h2>
+<p>マイマンティは医療サービスではありません。ルーティン、運動のやり方、マンティのコーチングは参考のためのもので、医師の診断や治療に代わるものではありません。</p>
+<ul><li>マンティはフォームを見ることができません。自分の体に合う運動と回数は、ご自身で決めてください。</li><li>持病のある方、妊娠中の方、けがから回復中の方は、運動の前に医師に相談してください。</li><li>痛みやめまいを感じたら、すぐにやめてください。</li></ul>
+<p>コーチングの文章の一部はAIが書き、送る前に人が確認します。それでも、体に合わない提案が含まれることがあります。コーチングを取り入れるかどうかは、利用者が選びます。</p>
+<h2 id="ja-7">7. 自分で作ったルーティンと記録</h2>
+<p>利用者が作ったルーティンと、自分で作った運動の権利は、利用者にあります。</p>
+<p>ルーティンと記録はスマートフォンに保存します。バックアップしていない場合、アプリを削除したり、スマートフォンをなくしたりすると、元に戻せないことがあります。「バックアップを削除」やアカウントの削除で消したバックアップは、元に戻せません。</p>
+<p>友だちに送るリンクとQRコードには、ルーティンの名前と内容が入っていて、受け取った人はだれでも見られます。知られたくない内容は入れないでください。以前のアプリで作った共有リンクは、開けないことがあります。</p>
+<h2 id="ja-8">8. してはいけないこと</h2>
+<ul><li>お支払いを回避したり、正しくない方法で有料機能を使ったりすること</li><li>許可なくアプリを複製したり、変更して配布したりすること。法律で認められている場合を除きます</li><li>サーバーに過度な負担をかけたり、運営を妨げたりすること</li><li>共有やお問い合わせで、他人を中傷する内容や法律に反する内容を送ること</li><li>著作権など、他人の権利を侵害すること</li></ul>
+<p>このようなことが確認された場合、必要な範囲で利用を制限することがあります。急ぐ場合を除き、先に理由をお知らせし、説明の機会を設けます。</p>
+<h2 id="ja-9">9. アプリの権利</h2>
+<p>アプリのデザイン、マンティのキャラクター、音声、おすすめのルーティンの権利は、当社または元の権利者にあります。利用者はこの規約に従って自分の端末でアプリを使うことができ、この権限を他人に譲ることはできません。オープンソースには、それぞれのライセンスが適用されます。</p>
+<h2 id="ja-10">10. アプリが変わるとき、止まるとき</h2>
+<p>アプリの改善にともない、機能が変わることがあります。点検や障害で一時的に止まることもあります。</p>
+<p>サブスクの特典を利用者に不利に変えるときや、アプリを終了するときは、30日前までにアプリまたはこのページでお知らせします。当社の都合で、サブスクの期間が残っているのに特典を終了する場合は、使えなかった期間の料金を返金します。</p>
+<h2 id="ja-11">11. 責任</h2>
+<p>当社の故意または過失により利用者に損害を与えた場合、当社は法令に従って責任を負います。次の場合、当社に故意または過失がない限り、責任を負いません。</p>
+<ul><li>天災や通信障害など、当社が防げない事情でアプリを使えなかった場合</li><li>スマートフォンの故障や紛失により、保存した記録がなくなった場合</li><li>上の「運動するときに守ること」を守らずにけがをした場合</li></ul>
+<p>運動の効果は人によって異なり、特定の結果を保証するものではありません。</p>
+<h2 id="ja-12">12. App Storeから入手したアプリ</h2>
+<p>App Storeからアプリを入手した方には、次の内容も適用されます。</p>
+<ul><li>この規約は利用者と当社の間の約束であり、Appleと結ぶものではありません。アプリとその内容については当社が責任を負います。</li><li>利用者は、自分が所有または管理するApple製の端末で、Appleメディアサービス利用規約の使用規則に従ってアプリを使えます。ファミリー共有など、その規則で認められたアカウントでも使えます。</li><li>アプリの保守とサポートは当社が行います。Appleにその義務はありません。</li><li>アプリが保証の内容を満たさない場合、利用者はAppleに知らせることができ、Appleはアプリの購入価格を返金することがあります。法律が認める範囲で、Appleはそのほかの保証責任を負いません。</li><li>アプリによる損害、法令違反、消費者保護とプライバシー、知的財産権に関する利用者や第三者からの請求には、Appleではなく当社が対応します。</li><li>利用者は、アメリカ政府の禁輸対象国またはテロ支援国に指定された国にいないこと、アメリカ政府の取引禁止または制限の対象者リストに載っていないことを表明します。</li><li>アプリを使うときは、通信会社の規約など、利用者に適用されるほかの会社の規約も守る必要があります。</li><li>Appleとその子会社はこの規約の第三者受益者であり、利用者に対してこの規約を守るよう求めることができます。</li></ul>
+<h2 id="ja-13">13. 規約を変更するとき</h2>
+<p>規約を変更するときは、適用の7日前までに、変わる内容と日付をこのページでお知らせします。利用者に不利な変更は、30日前までにお知らせします。新しい規約に同意しない場合は、アプリの利用をやめてサブスクを解約できます。</p>
+<h2 id="ja-14">14. 争いが起きたとき</h2>
+<p>この規約には韓国の法律を適用します。ほかの国にお住まいの方は、その国の消費者保護法が保障する権利をそのまま持ちます。</p>
+<p>問題が起きたときは、まず下の連絡先にお知らせください。解決しない場合、韓国では韓国消費者院や電子取引紛争調停委員会に調停を申請できます。訴訟は法律で定められた裁判所で行います。購入に関して消費者が起こす訴訟は、訴えを起こす時点の消費者の住所を管轄する地方裁判所で行います。</p>
+<h2 id="ja-15">15. お問い合わせ先</h2>
+<ul><li>事業者：Just Init（저스트이닛、딸깍공방）、代表 최정심（Jeongsim Choi）</li><li>事業者登録番号：524-44-01023（韓国）</li><li>通信販売業申告番号：2025-충북제천-0104</li><li>住所：韓国 忠清北道 堤川市 의병대로61길 47（47, Uibyeong-daero 61-gil, Jecheon-si, Chungcheongbuk-do）</li><li>メール：<a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>電話：+82-10-6822-9802</li></ul>
+<p>アプリの設定の「お問い合わせ」からも送れます。返信をご希望の場合は、連絡先もあわせて書いてください。</p>
+<p>施行日：2027年1月7日</p>
+<footer><a href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a><a href="mailto:justinit.service@gmail.com">お問い合わせ</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+</main>
+<script>
+{
+  const docs = [...document.querySelectorAll('.doc')];
+  const picks = [...document.querySelectorAll('.pick a')];
+  const langs = docs.map((d) => d.lang);
+  // 주소에 적힌 언어, 목차 링크의 언어, 휴대폰의 언어 순서로 고른다. 없는 언어면 영어.
+  const wanted = () => {
+    const asked = [new URLSearchParams(location.search).get('lang'), location.hash.slice(1, 3)];
+    const phone = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2).toLowerCase());
+    return [...asked, ...phone].find((l) => langs.includes(l)) || 'en';
+  };
+  const show = (lang) => {
+    for (const d of docs) d.hidden = d.lang !== lang;
+    for (const p of picks) p.dataset.lang === lang ? p.setAttribute('aria-current', 'page') : p.removeAttribute('aria-current');
+    document.documentElement.lang = lang;
+    document.title = docs.find((d) => d.lang === lang).dataset.title;
+  };
+  for (const p of picks) p.addEventListener('click', (e) => {
+    e.preventDefault();
+    history.replaceState(null, '', '?lang=' + p.dataset.lang);
+    show(p.dataset.lang);
+    scrollTo(0, 0);
+  });
+  show(wanted());
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body>
+</html>

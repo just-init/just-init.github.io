@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내만트</title>
+<meta name="theme-color" content="#0f1116">
+<link rel="icon" href="/app-icons/smart-workout-counter.png">
+<style>
+:root { color-scheme: dark; --bg: #0f1116; --surface: #1a1d26; --line: #262a36; --text: #f9f9fa; --text2: #c3c5c9; --text3: #9c9fa5; --lime: #c5ea52; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text2); font: 16px/1.75 Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+[lang=ja] { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif; }
+[lang=ko] { word-break: keep-all; }
+.doc, .pick div { max-width: 800px; margin: 0 auto; padding-inline: 20px; overflow-wrap: anywhere; }
+a { color: var(--lime); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 4px; }
+b, h1, h2, h3 { color: var(--text); }
+.pick { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--line); }
+.pick div { display: flex; gap: 4px; justify-content: flex-end; padding-block: 6px; }
+.pick a { padding: 8px 14px; min-height: 44px; border-radius: 22px; color: var(--text2); font-size: 15px; text-decoration: none; }
+.pick a[aria-current] { background: var(--text); color: var(--bg); font-weight: 700; }
+.top, footer { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; font-size: 14px; }
+.top { padding-top: 20px; }
+.top a, footer a { color: var(--text2); padding-block: 8px; text-decoration: none; }
+.top .brand { color: var(--text); font-size: 17px; font-weight: 800; margin-right: auto; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.25; letter-spacing: -.02em; margin: 36px 0 20px; }
+h2 { font-size: 23px; line-height: 1.35; margin: 56px 0 12px; }
+h3 { font-size: 17px; margin: 30px 0 8px; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 16px; padding-left: 20px; }
+li { margin-bottom: 8px; }
+.toc { background: var(--surface); border-radius: 16px; padding: 18px 22px; margin-top: 28px; }
+.toc ol { margin: 8px 0 0; padding-left: 22px; }
+.toc li { margin: 0; }
+.toc a { display: inline-block; padding-block: 5px; color: var(--text2); text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 15px; line-height: 1.6; }
+th, td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+th { color: var(--text3); font-size: 14px; font-weight: 600; }
+td:first-child { color: var(--text); }
+footer { margin-top: 64px; padding-block: 24px 48px; border-top: 1px solid var(--line); }
+footer p { flex-basis: 100%; margin: 8px 0 0; color: var(--text3); font-size: 13px; }
+@media (min-width: 640px) { .toc ol { columns: 2; } }
+@media (max-width: 639px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { background: var(--surface); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  td { border: 0; padding: 0; }
+  td + td { margin-top: 8px; }
+  td:first-child { font-weight: 700; }
+  td + td::before { content: attr(data-l); display: block; color: var(--text3); font-size: 13px; }
+}
+@media print { .pick { display: none; } }
+</style>
+</head>
+<body>
+<div class="pick"><div><a href="?lang=ko" data-lang="ko" lang="ko">한국어</a><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=ja" data-lang="ja" lang="ja">日本語</a></div></div>
+<main>
+<div class="doc" lang="ko" data-title="내만트">
+<nav class="top"><a class="brand" href="./?lang=ko">내만트</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a></nav>
+<h1>내만트</h1>
+<p>나한테 맞는 운동 루틴을 직접 만들고, 횟수를 세어주는 목소리를 들으며 운동하는 앱입니다.</p>
+<p><a href="https://apps.apple.com/kr/app/id1546110594">App Store에서 받기</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.brenin.excercise">Google Play에서 받기</a></p>
+
+
+<h2>문의하기</h2>
+<p>앱 설정의 "문의하기"나 이메일로 보내주세요. 답을 받으려면 연락처를 함께 적어주세요.</p>
+<ul><li>이메일: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>전화: 010-6822-9802</li></ul>
+<h2>구독과 환불</h2>
+<p>구독은 앱 설정의 "내 이용권"이나 스토어의 구독 관리에서 해지할 수 있습니다. 환불은 결제한 스토어에 신청해 주세요. 자세한 내용은 <a href="https://just-init.github.io/smart-workout-counter/terms">이용약관</a>에 있습니다.</p>
+<h2>만든 곳</h2>
+<p>저스트이닛(Just Init, 딸깍공방), 대표 최정심</p>
+<ul><li>사업자등록번호: 524-44-01023</li><li>통신판매업 신고번호: 2025-충북제천-0104</li><li>주소: 충청북도 제천시 의병대로61길 47(자작동)</li></ul>
+<footer><a href="./?lang=ko">내가만든트레이너</a><a href="./terms?lang=ko">이용약관</a><a href="./privacy?lang=ko">개인정보처리방침</a><a href="mailto:justinit.service@gmail.com">문의하기</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+<div class="doc" lang="en" data-title="MyMant">
+<nav class="top"><a class="brand" href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a></nav>
+<h1>MyMant</h1>
+<p>An app for making workout routines that fit you and working out to a voice that counts your reps.</p>
+<p><a href="https://apps.apple.com/app/id1546110594">Get it on the App Store</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.brenin.excercise">Get it on Google Play</a></p>
+
+
+<h2>Contact us</h2>
+<p>Write to us from "Contact us" in the app's Settings, or by email. If you would like a reply, please include your contact details.</p>
+<ul><li>Email: <a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>Phone: +82-10-6822-9802</li></ul>
+<h2>Subscriptions and refunds</h2>
+<p>You can cancel your subscription from "My pass" in the app's Settings or in your app store's subscription settings. For a refund, please ask the app store where you paid. See the <a href="https://just-init.github.io/smart-workout-counter/terms">Terms of Use</a> for details.</p>
+<h2>Who makes it</h2>
+<p>Just Init (저스트이닛, 딸깍공방), Representative 최정심 (Jeongsim Choi)</p>
+<ul><li>Business Registration No.: 524-44-01023 (South Korea)</li><li>Mail-order Business Report No.: 2025-충북제천-0104</li><li>Address: 47, Uibyeong-daero 61-gil, Jecheon-si, Chungcheongbuk-do, South Korea</li></ul>
+<footer><a href="./?lang=en">MyMant</a><a href="./terms?lang=en">Terms of use</a><a href="./privacy?lang=en">Privacy policy</a><a href="mailto:justinit.service@gmail.com">Contact</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+<div class="doc" lang="ja" data-title="マイマンティ">
+<nav class="top"><a class="brand" href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a></nav>
+<h1>マイマンティ</h1>
+<p>自分に合う運動ルーティンを作り、回数を数える音声を聞きながら運動するアプリです。</p>
+<p><a href="https://apps.apple.com/jp/app/id1546110594">App Storeで入手</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.brenin.excercise">Google Playで入手</a></p>
+
+
+<h2>お問い合わせ</h2>
+<p>アプリの設定の「お問い合わせ」、またはメールでお送りください。返信をご希望の場合は、連絡先もあわせて書いてください。</p>
+<ul><li>メール：<a href="mailto:justinit.service@gmail.com">justinit.service@gmail.com</a></li><li>電話：+82-10-6822-9802</li></ul>
+<h2>サブスクと返金</h2>
+<p>サブスクは、アプリの設定の「利用プラン」、またはストアのサブスクリプション管理から解約できます。返金は、お支払いをしたストアに申請してください。詳しくは<a href="https://just-init.github.io/smart-workout-counter/terms">利用規約</a>をご覧ください。</p>
+<h2>運営者</h2>
+<p>Just Init（저스트이닛、딸깍공방）、代表 최정심（Jeongsim Choi）</p>
+<ul><li>事業者登録番号：524-44-01023（韓国）</li><li>通信販売業申告番号：2025-충북제천-0104</li><li>住所：韓国 忠清北道 堤川市 의병대로61길 47（47, Uibyeong-daero 61-gil, Jecheon-si, Chungcheongbuk-do）</li></ul>
+<footer><a href="./?lang=ja">マイマンティ</a><a href="./terms?lang=ja">利用規約</a><a href="./privacy?lang=ja">プライバシーポリシー</a><a href="mailto:justinit.service@gmail.com">お問い合わせ</a><p>Copyright © Just Init. All rights reserved.</p></footer>
+</div>
+</main>
+<script>
+{
+  const docs = [...document.querySelectorAll('.doc')];
+  const picks = [...document.querySelectorAll('.pick a')];
+  const langs = docs.map((d) => d.lang);
+  // 주소에 적힌 언어, 목차 링크의 언어, 휴대폰의 언어 순서로 고른다. 없는 언어면 영어.
+  const wanted = () => {
+    const asked = [new URLSearchParams(location.search).get('lang'), location.hash.slice(1, 3)];
+    const phone = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2).toLowerCase());
+    return [...asked, ...phone].find((l) => langs.includes(l)) || 'en';
+  };
+  const show = (lang) => {
+    for (const d of docs) d.hidden = d.lang !== lang;
+    for (const p of picks) p.dataset.lang === lang ? p.setAttribute('aria-current', 'page') : p.removeAttribute('aria-current');
+    document.documentElement.lang = lang;
+    document.title = docs.find((d) => d.lang === lang).dataset.title;
+  };
+  for (const p of picks) p.addEventListener('click', (e) => {
+    e.preventDefault();
+    history.replaceState(null, '', '?lang=' + p.dataset.lang);
+    show(p.dataset.lang);
+    scrollTo(0, 0);
+  });
+  show(wanted());
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body>
+</html>
